@@ -2934,6 +2934,22 @@
     ]
   },
   {
+    "id": "wrld_9fa96837-7a80-4fc3-869a-d636a75c81bb",
+    "name": "Disney Dreams",
+    "authorHint": "",
+    "firstSeenAt": "2026-11-28",
+    "lastSeenAt": "2026-11-28",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-250081",
+        "firstSeenAt": "2026-11-28",
+        "lastSeenAt": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "wrld_a11898da-bbcd-467b-adb0-5e76152c9be4",
     "name": "For the curse of life is the curse of want․",
     "authorHint": "",
@@ -4261,6 +4277,22 @@
         "source": "catalog",
         "ref": "https://vrchat.com/home/world/wrld_f3e9bbbf-3cb6-4725-8452-e6d25edd268c/info",
         "firstSeenAt": "2026-11-04",
+        "lastSeenAt": "2026-11-28"
+      }
+    ]
+  },
+  {
+    "id": "wrld_f405989d-35da-4f97-9815-555aeb575844",
+    "name": "DVD安売王 – Video and Book Store",
+    "authorHint": "",
+    "firstSeenAt": "2026-11-28",
+    "lastSeenAt": "2026-11-28",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-240057",
+        "firstSeenAt": "2026-11-28",
         "lastSeenAt": "2026-11-28"
       }
     ]
