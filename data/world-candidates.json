@@ -46,5 +46,21 @@
     ],
     "firstDiscoveredAt": "2026-11-28",
     "lastSeenAt": "2026-11-28"
+  },
+  {
+    "id": "wrld_72475299-c91a-4bc9-88a5-4e1f31dc898b",
+    "name": "Apocalyptic City 2",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260491",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29"
   }
 ]

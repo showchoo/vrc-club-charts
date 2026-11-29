@@ -2138,6 +2138,22 @@
     ]
   },
   {
+    "id": "wrld_72475299-c91a-4bc9-88a5-4e1f31dc898b",
+    "name": "Apocalyptic City 2",
+    "authorHint": "",
+    "firstSeenAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260491",
+        "firstSeenAt": "2026-11-29",
+        "lastSeenAt": "2026-11-29"
+      }
+    ]
+  },
+  {
     "id": "wrld_7431a241-e116-44d5-8034-0372209a66bd",
     "name": "Soul Fest",
     "authorHint": "Smooth_Octopus",
