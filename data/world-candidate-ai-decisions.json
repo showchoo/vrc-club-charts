@@ -1529,5 +1529,43 @@
     "discoverySources": [
       "sia_vr_club"
     ]
+  },
+  {
+    "id": "wrld_9fa96837-7a80-4fc3-869a-d636a75c81bb",
+    "name": "Disney Dreams",
+    "author": "MrCreepyPasta",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "World name is Disney Dreams",
+        "Description mentions Disneyland and avatar exploration",
+        "Tags include themepark and avatars",
+        "Thumbnail shows a castle with fireworks resembling a theme park"
+      ],
+      "reasonJa": "ディズニーランドを模したテーマパークやアバター体験のためのワールドであり、ナイトクラブやレイブスペースではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-11-29T03:48:16.220004+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_f405989d-35da-4f97-9815-555aeb575844",
+    "name": "",
+    "author": "",
+    "status": "needs_review",
+    "classification": {},
+    "note": "Official World lookup HTTP 404",
+    "reviewedAt": "2026-11-29T03:48:16.318313+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1"
   }
 ]
