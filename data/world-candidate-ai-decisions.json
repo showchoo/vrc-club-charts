@@ -1567,5 +1567,30 @@
     "policyRevision": "dj-tag-auto-admission-20261105-v1",
     "source": "auto-discovery",
     "classifierRevision": "dj-tag-auto-admission-20261105-v1"
+  },
+  {
+    "id": "wrld_72475299-c91a-4bc9-88a5-4e1f31dc898b",
+    "name": "Apocalyptic City 2",
+    "author": "Display",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "World name implies an urban or apocalyptic theme rather than a club.",
+        "Thumbnail depicts a zombie-like creature and a destroyed city background.",
+        "No metadata or tags suggesting music events, DJ booths, or dance floors."
+      ],
+      "reasonJa": "ワールド名やサムネイルにゾンビや終末的な都市が描かれており、ナイトクラブやレイブスペースの目的を示唆する要素はありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-11-30T03:31:23.480514+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
   }
 ]
