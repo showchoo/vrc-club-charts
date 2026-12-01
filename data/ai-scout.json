@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-30T01:18:35+00:00",
+  "updatedAt": "2026-12-01T08:57:13+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
   "summary": {
-    "totalCandidates": 206,
+    "totalCandidates": 208,
     "assessed": 24,
-    "newAssessments": 4,
-    "pending": 178
+    "newAssessments": 2,
+    "pending": 182
   },
   "scored": [
     {
@@ -599,15 +599,12 @@
       "url": "https://vrcmap.com/world/wrld_f405989d-35da-4f97-9815-555aeb575844"
     },
     {
-      "id": "wrld_1910ed89-05b9-44e7-b127-9a69b8b976be",
-      "name": "Neptune Night Club",
-      "author": "Plutto2Times",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK",
-        "STAGE"
-      ],
-      "url": "worlds/wrld_1910ed89-05b9-44e7-b127-9a69b8b976be.html"
+      "id": "wrld_ecbf90a7-5d86-4510-8ea4-4e6944c0358f",
+      "name": "Hotel SASAGRANDE",
+      "author": "Unknown",
+      "sourceType": "discovery",
+      "signals": [],
+      "url": "https://vrcmap.com/world/wrld_ecbf90a7-5d86-4510-8ea4-4e6944c0358f"
     },
     {
       "id": "wrld_856c161d-b995-4349-8a72-d10ad498300a",
@@ -619,6 +616,14 @@
         "STAGE"
       ],
       "url": "worlds/wrld_856c161d-b995-4349-8a72-d10ad498300a.html"
+    },
+    {
+      "id": "wrld_23b69c26-2362-4aee-87f6-b6436c0fcc03",
+      "name": "Tiny Days",
+      "author": "Unknown",
+      "sourceType": "discovery",
+      "signals": [],
+      "url": "https://vrcmap.com/world/wrld_23b69c26-2362-4aee-87f6-b6436c0fcc03"
     },
     {
       "id": "wrld_5afa5c1e-6ee5-4c75-aebb-31a9f815a660",
@@ -709,6 +714,16 @@
       "url": "worlds/wrld_93b579a8-2e50-40a1-96c2-42aadf03d19f.html"
     },
     {
+      "id": "wrld_b0f29164-495d-443b-869d-afc6bc99e3f2",
+      "name": "Girl's night",
+      "author": "Ame୨୧",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_b0f29164-495d-443b-869d-afc6bc99e3f2.html"
+    },
+    {
       "id": "wrld_93923db0-58eb-4f09-8e8b-8a47f7325b33",
       "name": "kakuhira's club house",
       "author": "kakuhira",
@@ -719,14 +734,14 @@
       "url": "worlds/wrld_93923db0-58eb-4f09-8e8b-8a47f7325b33.html"
     },
     {
-      "id": "wrld_53631603-d238-43f5-bb72-c71b63d16c50",
-      "name": "LIQUID ˸ LAB",
-      "author": "Italiandogs",
+      "id": "wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89",
+      "name": "Lights Out Night Club",
+      "author": "Lights Out Host",
       "sourceType": "catalog",
       "signals": [
         "AUDIOLINK"
       ],
-      "url": "worlds/wrld_53631603-d238-43f5-bb72-c71b63d16c50.html"
+      "url": "worlds/wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89.html"
     },
     {
       "id": "wrld_5ba82632-3195-4358-b8f7-e0e63983abb6",
@@ -749,6 +764,16 @@
       "url": "worlds/wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682.html"
     },
     {
+      "id": "wrld_3dddfdf9-08dd-48c1-8045-2933d48932ab",
+      "name": "Shatoo's Dance Stage",
+      "author": "Shatoo",
+      "sourceType": "catalog",
+      "signals": [
+        "STAGE"
+      ],
+      "url": "worlds/wrld_3dddfdf9-08dd-48c1-8045-2933d48932ab.html"
+    },
+    {
       "id": "wrld_eb503f20-2270-4ecb-8622-9ecf080ea51f",
       "name": "Solitude （Club Set）",
       "author": "Atom_ilalia",
@@ -757,36 +782,6 @@
         "AUDIOLINK"
       ],
       "url": "worlds/wrld_eb503f20-2270-4ecb-8622-9ecf080ea51f.html"
-    },
-    {
-      "id": "wrld_5927be27-1e70-4f4a-98fb-439d343933ed",
-      "name": "stadium rave A （audiolink party world ）",
-      "author": "ALDUMGAMES",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_5927be27-1e70-4f4a-98fb-439d343933ed.html"
-    },
-    {
-      "id": "wrld_3b6d25b1-8dfd-4e92-b66b-a67075953cf8",
-      "name": "The Ruiners Club Venue［BETA VERSION］",
-      "author": "Ａｒｔｉ",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_3b6d25b1-8dfd-4e92-b66b-a67075953cf8.html"
-    },
-    {
-      "id": "wrld_aa51adba-1554-4d53-b9a5-fa1501ed32d2",
-      "name": "TUBE VR - IN THE DANCE",
-      "author": "Hadean",
-      "sourceType": "catalog",
-      "signals": [
-        "IMMERSIVE"
-      ],
-      "url": "worlds/wrld_aa51adba-1554-4d53-b9a5-fa1501ed32d2.html"
     }
   ],
   "attempts": {
@@ -803,7 +798,7 @@
       "status": "assessed"
     },
     "wrld_1910ed89-05b9-44e7-b127-9a69b8b976be": {
-      "checkedAt": "2026-11-24T04:16:53+00:00",
+      "checkedAt": "2026-12-01T08:57:06+00:00",
       "status": "assessed"
     },
     "wrld_856c161d-b995-4349-8a72-d10ad498300a": {
@@ -875,11 +870,11 @@
       "status": "assessed"
     },
     "wrld_53631603-d238-43f5-bb72-c71b63d16c50": {
-      "checkedAt": "2026-11-24T04:16:55+00:00",
+      "checkedAt": "2026-12-01T08:57:08+00:00",
       "status": "assessed"
     },
     "wrld_5ba82632-3195-4358-b8f7-e0e63983abb6": {
-      "checkedAt": "2026-11-24T04:16:57+00:00",
+      "checkedAt": "2026-12-01T08:57:10+00:00",
       "status": "insufficient-image"
     },
     "wrld_7da653ea-7eab-432a-90ba-fa158398d47e": {
@@ -911,7 +906,7 @@
       "status": "assessed"
     },
     "wrld_3b6d25b1-8dfd-4e92-b66b-a67075953cf8": {
-      "checkedAt": "2026-11-23T00:17:38+00:00",
+      "checkedAt": "2026-12-01T08:57:13+00:00",
       "status": "insufficient-image"
     },
     "wrld_aa51adba-1554-4d53-b9a5-fa1501ed32d2": {
