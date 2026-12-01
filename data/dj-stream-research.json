@@ -1,6 +1,6 @@
 {
   "methodVersion": "gemini-grounded-search-v1",
-  "updatedAt": "2026-11-30T01:30:11+00:00",
+  "updatedAt": "2026-12-01T09:02:27+00:00",
   "worlds": [
     {
       "id": "wrld_cb038e55-713b-4aa7-a1d2-d4f37a403c92",
@@ -432,13 +432,12 @@
       "id": "wrld_1910ed89-05b9-44e7-b127-9a69b8b976be",
       "name": "Neptune Night Club",
       "author": "Plutto2Times",
-      "checkedAt": "2026-11-28T02:05:50+00:00",
-      "metadataStatus": "official_public",
+      "checkedAt": "2026-12-01T09:02:26+00:00",
+      "metadataStatus": "official_nonpublic",
       "method": "gemini-grounded-search-v1",
-      "status": "research_unavailable",
-      "summaryJa": "調査APIまたは公式情報にアクセスできないため保留。",
+      "status": "non_public",
+      "summaryJa": "公式APIで非公開Worldと確認。掲載対象外。",
       "sources": [],
-      "errorType": "HTTPError",
       "requiresHumanVerification": true
     },
     {
@@ -458,7 +457,7 @@
       "id": "wrld_654d9708-c6ad-4120-a8cc-52048fea24d7",
       "name": "NOIR X ECLIPSE",
       "author": "Dustyᵀᴹ",
-      "checkedAt": "2026-11-28T02:05:50+00:00",
+      "checkedAt": "2026-12-01T09:02:26+00:00",
       "metadataStatus": "unavailable",
       "method": "gemini-grounded-search-v1",
       "status": "research_unavailable",
@@ -471,7 +470,7 @@
       "id": "wrld_856c161d-b995-4349-8a72-d10ad498300a",
       "name": "Oh's Party Ballroom",
       "author": "emymin",
-      "checkedAt": "2026-11-28T02:05:50+00:00",
+      "checkedAt": "2026-12-01T09:02:26+00:00",
       "metadataStatus": "official_public",
       "method": "gemini-grounded-search-v1",
       "status": "research_unavailable",
@@ -497,7 +496,7 @@
       "id": "wrld_68a3f45f-869e-4cc0-a907-7a7adcbe181c",
       "name": "particle abyss 2.0",
       "author": "Cyberƴ",
-      "checkedAt": "2026-11-24T04:22:00+00:00",
+      "checkedAt": "2026-12-01T09:02:26+00:00",
       "metadataStatus": "official_public",
       "method": "gemini-grounded-search-v1",
       "status": "research_unavailable",
