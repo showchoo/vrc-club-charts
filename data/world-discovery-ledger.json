@@ -694,6 +694,22 @@
     ]
   },
   {
+    "id": "wrld_23b69c26-2362-4aee-87f6-b6436c0fcc03",
+    "name": "Tiny Days",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-01",
+    "lastSeenAt": "2026-12-01",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260495",
+        "firstSeenAt": "2026-12-01",
+        "lastSeenAt": "2026-12-01"
+      }
+    ]
+  },
+  {
     "id": "wrld_24ad9d9c-1489-406d-af2f-aeb938831280",
     "name": "padded boiler room",
     "authorHint": "KER 3271",
@@ -4159,6 +4175,22 @@
         "source": "catalog",
         "ref": "https://vrchat.com/home/world/wrld_ec231372-9617-4299-8f71-613c51362a63/info",
         "firstSeenAt": "2026-11-04",
+        "lastSeenAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "wrld_ecbf90a7-5d86-4510-8ea4-4e6944c0358f",
+    "name": "Hotel SASAGRANDE",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-01",
+    "lastSeenAt": "2026-12-01",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-230911",
+        "firstSeenAt": "2026-12-01",
         "lastSeenAt": "2026-12-01"
       }
     ]

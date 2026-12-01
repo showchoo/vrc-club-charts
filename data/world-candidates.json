@@ -61,6 +61,38 @@
       "source:sia-vr-club"
     ],
     "firstDiscoveredAt": "2026-11-29",
-    "lastSeenAt": "2026-11-29"
+    "lastSeenAt": "2026-12-01"
+  },
+  {
+    "id": "wrld_ecbf90a7-5d86-4510-8ea4-4e6944c0358f",
+    "name": "Hotel SASAGRANDE",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-230911",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2026-12-01",
+    "lastSeenAt": "2026-12-01"
+  },
+  {
+    "id": "wrld_23b69c26-2362-4aee-87f6-b6436c0fcc03",
+    "name": "Tiny Days",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260495",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2026-12-01",
+    "lastSeenAt": "2026-12-01"
   }
 ]
