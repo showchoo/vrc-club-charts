@@ -3722,6 +3722,22 @@
     ]
   },
   {
+    "id": "wrld_cb24b0cd-6b84-4044-bcef-7a7a0ed4071d",
+    "name": "わたしのおうち",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-02",
+    "lastSeenAt": "2026-12-02",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260523",
+        "firstSeenAt": "2026-12-02",
+        "lastSeenAt": "2026-12-02"
+      }
+    ]
+  },
+  {
     "id": "wrld_ccc4e982-23d5-45e8-81e9-0b1ebc2a882f",
     "name": "Poolside Partyǃ Golden Sunset - Pachi",
     "authorHint": "okgold",

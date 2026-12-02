@@ -37,47 +37,47 @@
   },
   "sourceHealth": {
     "vrcmap_music": {
-      "lastAttemptAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-02",
       "status": "unavailable",
       "errorType": "RuntimeError"
     },
     "vrcmap_new": {
-      "lastAttemptAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-02",
       "status": "unavailable",
       "errorType": "RuntimeError"
     },
     "vrcmap_cafe": {
-      "lastAttemptAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-02",
       "status": "skipped_host_unreachable"
     },
     "vrcmap_japan": {
-      "lastAttemptAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-02",
       "status": "skipped_host_unreachable"
     },
     "vrcmap_trending": {
-      "lastAttemptAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-02",
       "status": "skipped_host_unreachable"
     },
     "vrcmap_chill": {
-      "lastAttemptAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-02",
       "status": "skipped_host_unreachable"
     },
     "vrcw_directory": {
-      "lastAttemptAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-02",
       "status": "disabled"
     },
     "vrchat_world_search": {
-      "lastAttemptAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-02",
       "status": "unavailable"
     },
     "vrcmap_related": {
-      "lastAttemptAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-02",
       "status": "skipped_host_unreachable",
       "seedsChecked": 0,
       "unregisteredLinks": 0
     },
     "sia_vr_club": {
-      "lastAttemptAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-02",
       "status": "ok",
       "articlesChecked": 5,
       "leads": 5,
@@ -96,19 +96,19 @@
       }
     },
     "vrcmap_detail_scan": {
-      "lastAttemptAt": "2026-12-01",
+      "lastAttemptAt": "2026-12-02",
       "selected": 0,
       "eligible_ids": 0,
-      "elapsedSeconds": 43.2
+      "elapsedSeconds": 23.3
     }
   },
   "vrcmapRelatedSeedIndex": 10,
-  "siaVrNextIndex": 48,
-  "vrcmapSourceNextIndex": 0,
+  "siaVrNextIndex": 53,
+  "vrcmapSourceNextIndex": 1,
   "siaVrSecondaryIndexes": {
-    "sia_vr_music": 28,
-    "sia_vr_bar": 28
+    "sia_vr_music": 30,
+    "sia_vr_bar": 30
   },
-  "lastDiscoveryAttempt": "2026-12-01",
+  "lastDiscoveryAttempt": "2026-12-02",
   "discoveryStatus": "ok"
 }

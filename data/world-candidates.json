@@ -77,7 +77,7 @@
       "source:sia-vr-club"
     ],
     "firstDiscoveredAt": "2026-12-01",
-    "lastSeenAt": "2026-12-01"
+    "lastSeenAt": "2026-12-02"
   },
   {
     "id": "wrld_23b69c26-2362-4aee-87f6-b6436c0fcc03",
@@ -94,5 +94,21 @@
     ],
     "firstDiscoveredAt": "2026-12-01",
     "lastSeenAt": "2026-12-01"
+  },
+  {
+    "id": "wrld_cb24b0cd-6b84-4044-bcef-7a7a0ed4071d",
+    "name": "わたしのおうち",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260523",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2026-12-02",
+    "lastSeenAt": "2026-12-02"
   }
 ]
