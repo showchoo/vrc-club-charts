@@ -1,25 +1,6 @@
 [
   {
-    "id": "feed-2e3ff5eadaa1b6a10845",
-    "name": "Quest Dance party Club No.286 [ VRC Quest対応DJイベント] 📅12月01日(火) OPEN 20:40 JST～ START 21:00 JST～ 今…",
-    "start": "2026-12-01T11:40:00Z",
-    "end": null,
-    "organizer": "@ClubDanceparty",
-    "worldName": "VRChat",
-    "genres": [
-      "DJ",
-      "DANCE"
-    ],
-    "url": "https://x.com/ClubDanceparty/status/2126926945497776406?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "2e3ff5eadaa1b6a10845",
-    "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-6a5486552472b201d64a",
+    "id": "feed-occ_11b8ea28697192a374d7",
     "name": "/／ 🗣 VRChat バンド リアル ライブイベント #ミュートできない夜 \\＼ 12/5(土) 14:50 開場 16:00開演 - 開催 まで あと５日 - https://t.co/W…",
     "start": "2026-12-05T05:50:00Z",
     "end": null,
@@ -31,25 +12,7 @@
     "url": "https://x.com/whocares_vrc/status/2127296571683598487?utm_source=yjrealtime&utm_medium=search",
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
-    "upstreamId": "6a5486552472b201d64a",
-    "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-5b7b0c57356cbbf2719a",
-    "name": "【お知らせ📣】 VRChat バンドによるリアル ライブイベント 『ミュートできない夜 -UNMUTED NIGHT-』 サポートとしてジャンクと夢二が出演します🔥 ►2026年12月5日(土…",
-    "start": "2026-12-05T05:50:00Z",
-    "end": null,
-    "organizer": "@PHANTOM25100",
-    "worldName": "VRChat",
-    "genres": [
-      "LIVE"
-    ],
-    "url": "https://x.com/PHANTOM25100/status/2122646209794027925?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "5b7b0c57356cbbf2719a",
+    "upstreamId": "occ_11b8ea28697192a374d7",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
@@ -73,8 +36,44 @@
     "confidence": 0.9
   },
   {
+    "id": "feed-4659a800b267719ffc42",
+    "name": "【次回 営業 日のご案内】 Club Moon Hopper Vol․85 12/6(sun) 21:50〜24:00 TimeTable DJ 22:00~ IprostaffNO (@LO…",
+    "start": "2026-12-06T12:50:00Z",
+    "end": null,
+    "organizer": "@ClubMoonHopper",
+    "worldName": "VRChat",
+    "genres": [
+      "DJ"
+    ],
+    "url": "https://x.com/ClubMoonHopper/status/2127724228481098093?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "4659a800b267719ffc42",
+    "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-1625e3d90b4128837a86",
+    "name": "【 VRCイベント告知 】 SUMMER of DREAMS 6th 2026/12/12（土）22:00～（JST） 音楽に酔い、空気に癒される。 大人のための、ラグジュアリー・プールパーテ…",
+    "start": "2026-12-12T13:00:00Z",
+    "end": null,
+    "organizer": "@maru17_vrc",
+    "worldName": "VRChat",
+    "genres": [
+      "MUSIC"
+    ],
+    "url": "https://x.com/maru17_vrc/status/2127961451910578599?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "1625e3d90b4128837a86",
+    "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
     "id": "feed-44dbb3e9e7715d7c2965",
-    "name": "12月は ライブ があります!!12/13(日) VRChat 最大級 ライブイベント ⚔ Autonomy vol.4 ⚔in Vket 2026 Winter Day3です!!みんな観に来…",
+    "name": "12月はライブがあります!!12/13(日) VRChat 最大級 ライブイベント ⚔ Autonomy vol.4 ⚔in Vket 2026 Winter Day3です!!みんな観に来てく…",
     "start": "2026-12-13T10:00:00Z",
     "end": null,
     "organizer": "@MC_tyawan",
@@ -123,6 +122,24 @@
     "sourceProvider": "cast_event_cal",
     "upstreamId": "22f2b13ee9bfd4413e5e",
     "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-2bc9df88bee52c6c240f",
+    "name": "【公演詳細解禁】 LYNT presents VRバレエ『超くるみ割り人形』 バレエ×演劇×殺陣×パーティクルライブ。伝統とVR表現が交差する新作ステージ、開幕。 📅12/27(日) 21:0…",
+    "start": "2026-12-27T12:00:00Z",
+    "end": null,
+    "organizer": "@LYNT_VR",
+    "worldName": "VRChat",
+    "genres": [
+      "LIVE"
+    ],
+    "url": "https://x.com/LYNT_VR/status/2127961053846003910?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "2bc9df88bee52c6c240f",
+    "upstreamCategory": "performance",
     "autoImported": true,
     "confidence": 0.9
   }
