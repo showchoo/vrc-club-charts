@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-01T08:57:13+00:00",
+  "updatedAt": "2026-12-02T15:36:39+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
   "summary": {
-    "totalCandidates": 208,
+    "totalCandidates": 209,
     "assessed": 24,
-    "newAssessments": 2,
+    "newAssessments": 3,
     "pending": 182
   },
   "scored": [
@@ -412,6 +412,29 @@
       "assessedAt": "2026-11-15T23:22:44+00:00"
     },
     {
+      "id": "wrld_93923db0-58eb-4f09-8e8b-8a47f7325b33",
+      "name": "kakuhira's club house",
+      "author": "kakuhira",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_93923db0-58eb-4f09-8e8b-8a47f7325b33.html",
+      "visualPotential": 60,
+      "factors": {
+        "visual": 3,
+        "lighting": 3,
+        "spatial": 3,
+        "originality": 3
+      },
+      "reasonJa": "暗い空間に幾何学模様のネオンやレーザーが広がり、中央に「KAKUHIRA」のロゴが配置されたサイバーパンク調のクラブ内観が確認できます。",
+      "cautionsJa": "サムネイル画像であるため、実際のワールド内での質感や動的な演出のクオリティについては判断できません。",
+      "confidence": "low",
+      "method": "single-thumbnail-ai-image-assessment",
+      "model": "gemini-3.5-flash-lite",
+      "assessedAt": "2026-12-02T15:36:30+00:00"
+    },
+    {
       "id": "wrld_7da653ea-7eab-432a-90ba-fa158398d47e",
       "name": "Midnight Street Club",
       "author": "nnnnnnなす",
@@ -525,29 +548,6 @@
       "method": "single-thumbnail-ai-image-assessment",
       "model": "gemini-3.5-flash-lite",
       "assessedAt": "2026-11-19T01:11:49+00:00"
-    },
-    {
-      "id": "wrld_720dce63-a9a7-4f95-af91-3ab9ad7801a9",
-      "name": "AudioLink ClubSystem",
-      "author": "JJavierPV",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_720dce63-a9a7-4f95-af91-3ab9ad7801a9.html",
-      "visualPotential": 55,
-      "factors": {
-        "visual": 3,
-        "lighting": 3,
-        "spatial": 3,
-        "originality": 2
-      },
-      "reasonJa": "赤と青のネオン調のライトや大型スピーカーが配置され、典型的なクラブの雰囲気が表現されています。",
-      "cautionsJa": "プロモーション用の文字が大きく重ねられており、実際のワールド内のレイアウトや質感を正確に把握するのは困難です。",
-      "confidence": "low",
-      "method": "single-thumbnail-ai-image-assessment",
-      "model": "gemini-3.5-flash-lite",
-      "assessedAt": "2026-10-06T12:51:30+00:00"
     }
   ],
   "candidates": [
@@ -607,6 +607,17 @@
       "url": "https://vrcmap.com/world/wrld_ecbf90a7-5d86-4510-8ea4-4e6944c0358f"
     },
     {
+      "id": "wrld_1910ed89-05b9-44e7-b127-9a69b8b976be",
+      "name": "Neptune Night Club",
+      "author": "Plutto2Times",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK",
+        "STAGE"
+      ],
+      "url": "worlds/wrld_1910ed89-05b9-44e7-b127-9a69b8b976be.html"
+    },
+    {
       "id": "wrld_856c161d-b995-4349-8a72-d10ad498300a",
       "name": "Oh's Party Ballroom",
       "author": "emymin",
@@ -624,6 +635,14 @@
       "sourceType": "discovery",
       "signals": [],
       "url": "https://vrcmap.com/world/wrld_23b69c26-2362-4aee-87f6-b6436c0fcc03"
+    },
+    {
+      "id": "wrld_cb24b0cd-6b84-4044-bcef-7a7a0ed4071d",
+      "name": "わたしのおうち",
+      "author": "Unknown",
+      "sourceType": "discovery",
+      "signals": [],
+      "url": "https://vrcmap.com/world/wrld_cb24b0cd-6b84-4044-bcef-7a7a0ed4071d"
     },
     {
       "id": "wrld_5afa5c1e-6ee5-4c75-aebb-31a9f815a660",
@@ -724,16 +743,6 @@
       "url": "worlds/wrld_b0f29164-495d-443b-869d-afc6bc99e3f2.html"
     },
     {
-      "id": "wrld_93923db0-58eb-4f09-8e8b-8a47f7325b33",
-      "name": "kakuhira's club house",
-      "author": "kakuhira",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_93923db0-58eb-4f09-8e8b-8a47f7325b33.html"
-    },
-    {
       "id": "wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89",
       "name": "Lights Out Night Club",
       "author": "Lights Out Host",
@@ -742,6 +751,16 @@
         "AUDIOLINK"
       ],
       "url": "worlds/wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89.html"
+    },
+    {
+      "id": "wrld_53631603-d238-43f5-bb72-c71b63d16c50",
+      "name": "LIQUID ˸ LAB",
+      "author": "Italiandogs",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_53631603-d238-43f5-bb72-c71b63d16c50.html"
     },
     {
       "id": "wrld_5ba82632-3195-4358-b8f7-e0e63983abb6",
@@ -754,16 +773,6 @@
       "url": "worlds/wrld_5ba82632-3195-4358-b8f7-e0e63983abb6.html"
     },
     {
-      "id": "wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682",
-      "name": "Neon Catnip - Customizable DJ Venue",
-      "author": "DJ Megu",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682.html"
-    },
-    {
       "id": "wrld_3dddfdf9-08dd-48c1-8045-2933d48932ab",
       "name": "Shatoo's Dance Stage",
       "author": "Shatoo",
@@ -772,16 +781,6 @@
         "STAGE"
       ],
       "url": "worlds/wrld_3dddfdf9-08dd-48c1-8045-2933d48932ab.html"
-    },
-    {
-      "id": "wrld_eb503f20-2270-4ecb-8622-9ecf080ea51f",
-      "name": "Solitude （Club Set）",
-      "author": "Atom_ilalia",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_eb503f20-2270-4ecb-8622-9ecf080ea51f.html"
     }
   ],
   "attempts": {
@@ -862,7 +861,7 @@
       "status": "assessed"
     },
     "wrld_93923db0-58eb-4f09-8e8b-8a47f7325b33": {
-      "checkedAt": "2026-11-25T03:01:36+00:00",
+      "checkedAt": "2026-12-02T15:36:30+00:00",
       "status": "assessed"
     },
     "wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89": {
@@ -882,7 +881,7 @@
       "status": "assessed"
     },
     "wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682": {
-      "checkedAt": "2026-11-25T03:01:38+00:00",
+      "checkedAt": "2026-12-02T15:36:33+00:00",
       "status": "assessed"
     },
     "wrld_c292785c-0700-449a-9963-2dd97dc3fa83": {
@@ -890,11 +889,11 @@
       "status": "assessed"
     },
     "wrld_eb503f20-2270-4ecb-8622-9ecf080ea51f": {
-      "checkedAt": "2026-11-25T03:01:41+00:00",
+      "checkedAt": "2026-12-02T15:36:36+00:00",
       "status": "assessed"
     },
     "wrld_5927be27-1e70-4f4a-98fb-439d343933ed": {
-      "checkedAt": "2026-11-25T03:01:43+00:00",
+      "checkedAt": "2026-12-02T15:36:39+00:00",
       "status": "insufficient-image"
     },
     "wrld_715a8c61-6558-4818-a938-50bbd5bced1b": {
