@@ -1592,5 +1592,55 @@
     "discoverySources": [
       "sia_vr_club"
     ]
+  },
+  {
+    "id": "wrld_ecbf90a7-5d86-4510-8ea4-4e6944c0358f",
+    "name": "Hotel SASAGRANDE",
+    "author": "Sasasa_sasa",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "Description indicates a hotel world with concept rooms for resting",
+        "Tags include relax, chill, sleep, and hotel",
+        "Thumbnail shows hotel rooms"
+      ],
+      "reasonJa": "ホテルをテーマにしたワールドであり、リラックスや睡眠を目的とした空間として設計されているためクラブではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-02T04:39:56.110519+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_23b69c26-2362-4aee-87f6-b6436c0fcc03",
+    "name": "Tiny Days",
+    "author": "enaa_",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "BOOTHで販売しているワールドのサンプルである",
+        "説明文にクラブや音楽イベントの記載がない",
+        "サムネイルは落ち着いた室内を描いた居住空間である"
+      ],
+      "reasonJa": "BOOTHで販売されているワールドのサンプルであり、居住空間を模した室内環境のためクラブではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-02T04:39:58.249905+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
   }
 ]
