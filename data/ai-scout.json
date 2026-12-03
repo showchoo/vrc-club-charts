@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-02T15:36:39+00:00",
+  "updatedAt": "2026-12-03T20:10:13+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
   "summary": {
     "totalCandidates": 209,
     "assessed": 24,
-    "newAssessments": 3,
-    "pending": 182
+    "newAssessments": 1,
+    "pending": 184
   },
   "scored": [
     {
@@ -773,14 +773,14 @@
       "url": "worlds/wrld_5ba82632-3195-4358-b8f7-e0e63983abb6.html"
     },
     {
-      "id": "wrld_3dddfdf9-08dd-48c1-8045-2933d48932ab",
-      "name": "Shatoo's Dance Stage",
-      "author": "Shatoo",
+      "id": "wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682",
+      "name": "Neon Catnip - Customizable DJ Venue",
+      "author": "DJ Megu",
       "sourceType": "catalog",
       "signals": [
-        "STAGE"
+        "AUDIOLINK"
       ],
-      "url": "worlds/wrld_3dddfdf9-08dd-48c1-8045-2933d48932ab.html"
+      "url": "worlds/wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682.html"
     }
   ],
   "attempts": {
@@ -813,7 +813,7 @@
       "status": "assessed"
     },
     "wrld_720dce63-a9a7-4f95-af91-3ab9ad7801a9": {
-      "checkedAt": "2026-10-06T12:51:30+00:00",
+      "checkedAt": "2026-12-03T20:10:10+00:00",
       "status": "assessed"
     },
     "wrld_099295a5-d221-4128-8f01-55cd81d71839": {
@@ -909,8 +909,8 @@
       "status": "insufficient-image"
     },
     "wrld_aa51adba-1554-4d53-b9a5-fa1501ed32d2": {
-      "checkedAt": "2026-11-24T04:16:59+00:00",
-      "status": "insufficient-image"
+      "checkedAt": "2026-12-03T20:10:13+00:00",
+      "status": "provider-unavailable"
     },
     "wrld_1c01d4a5-521a-47bd-9172-f36a8c712384": {
       "checkedAt": "2026-10-11T22:52:50+00:00",
