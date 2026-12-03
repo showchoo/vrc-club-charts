@@ -1,6 +1,6 @@
 [
   {
-    "id": "feed-occ_11b8ea28697192a374d7",
+    "id": "feed-occ_9354fb1f44b1ced0f92a",
     "name": "/／ 🗣 VRChat バンド リアル ライブイベント #ミュートできない夜 \\＼ 12/5(土) 14:50 開場 16:00開演 - 開催 まで あと５日 - https://t.co/W…",
     "start": "2026-12-05T05:50:00Z",
     "end": null,
@@ -12,7 +12,7 @@
     "url": "https://x.com/whocares_vrc/status/2127296571683598487?utm_source=yjrealtime&utm_medium=search",
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
-    "upstreamId": "occ_11b8ea28697192a374d7",
+    "upstreamId": "occ_9354fb1f44b1ced0f92a",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
@@ -49,6 +49,24 @@
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
     "upstreamId": "4659a800b267719ffc42",
+    "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-157beb35eaa1c9430ad6",
+    "name": "第57回 VRChat 上でエロゲソング DJ をやる会 ――――――――――― 🗓️2026/12/11[fri] 🕘️21:00-25:00 JST ✨️✨️✨️ Group +✨️✨️✨…",
+    "start": "2026-12-10T20:00:00Z",
+    "end": null,
+    "organizer": "@gildir07_vrc",
+    "worldName": "VRChat",
+    "genres": [
+      "DJ"
+    ],
+    "url": "https://x.com/gildir07_vrc/status/2128088727633465481?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "157beb35eaa1c9430ad6",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
@@ -122,24 +140,6 @@
     "sourceProvider": "cast_event_cal",
     "upstreamId": "22f2b13ee9bfd4413e5e",
     "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-2bc9df88bee52c6c240f",
-    "name": "【公演詳細解禁】 LYNT presents VRバレエ『超くるみ割り人形』 バレエ×演劇×殺陣×パーティクルライブ。伝統とVR表現が交差する新作ステージ、開幕。 📅12/27(日) 21:0…",
-    "start": "2026-12-27T12:00:00Z",
-    "end": null,
-    "organizer": "@LYNT_VR",
-    "worldName": "VRChat",
-    "genres": [
-      "LIVE"
-    ],
-    "url": "https://x.com/LYNT_VR/status/2127961053846003910?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "2bc9df88bee52c6c240f",
-    "upstreamCategory": "performance",
     "autoImported": true,
     "confidence": 0.9
   }
