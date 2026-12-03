@@ -1642,5 +1642,30 @@
     "discoverySources": [
       "sia_vr_club"
     ]
+  },
+  {
+    "id": "wrld_cb24b0cd-6b84-4044-bcef-7a7a0ed4071d",
+    "name": "わたしのおうち",
+    "author": "PanpacaTiltott",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "Tags include content_horror and author_tag_Horror",
+        "Description warns against viewing alone at night",
+        "Thumbnail shows a retro web layout indicative of a horror experience"
+      ],
+      "reasonJa": "ホラーをテーマとしたワールドであり、クラブやDJイベントの目的ではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-03T05:13:46.775445+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
   }
 ]
