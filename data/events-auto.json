@@ -1,7 +1,43 @@
 [
   {
-    "id": "feed-occ_9354fb1f44b1ced0f92a",
-    "name": "/／ 🗣 VRChat バンド リアル ライブイベント #ミュートできない夜 \\＼ 12/5(土) 14:50 開場 16:00開演 - 開催 まで あと５日 - https://t.co/W…",
+    "id": "feed-e63f11279d9d58f2e958",
+    "name": "VRChat に OPEN した #バーチャルピューロ『#MF文庫Jライブラリー』の ライブ ルームで毎日20時から観られる、クロミちゃんやモチポリたちの ライブ ステージをゆゆさんと見てきま…",
+    "start": "2026-12-04T11:00:00Z",
+    "end": null,
+    "organizer": "@hazumi_ai",
+    "worldName": "VRChat",
+    "genres": [
+      "LIVE"
+    ],
+    "url": "https://x.com/hazumi_ai/status/2128620732804674030?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "e63f11279d9d58f2e958",
+    "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-9245e15230e1fa805887",
+    "name": "【 告知 】 VRC スクール文化祭の イベント として、『パーティクルライ部発表会』を行います！ VRC スクールOBのパーティクル ライブ が観られる イベント です。中には普段見られない…",
+    "start": "2026-12-04T13:00:00Z",
+    "end": null,
+    "organizer": "@GlinTFraulein",
+    "worldName": "VRChat",
+    "genres": [
+      "LIVE"
+    ],
+    "url": "https://x.com/GlinTFraulein/status/2128709558193606981?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "9245e15230e1fa805887",
+    "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-f91d64f3fab83a511ffc",
+    "name": "/／ 🗣 VRChat バンド リアル ライブイベント #ミュートできない夜 \\＼ 12/5(土) 14:50 開場 16:00開演 - 開催 まで あと２日 - https://t.co/l…",
     "start": "2026-12-05T05:50:00Z",
     "end": null,
     "organizer": "@whocares_vrc",
@@ -9,16 +45,70 @@
     "genres": [
       "LIVE"
     ],
-    "url": "https://x.com/whocares_vrc/status/2127296571683598487?utm_source=yjrealtime&utm_medium=search",
+    "url": "https://x.com/whocares_vrc/status/2128383738447053091?utm_source=yjrealtime&utm_medium=search",
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
-    "upstreamId": "occ_9354fb1f44b1ced0f92a",
+    "upstreamId": "f91d64f3fab83a511ffc",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
   },
   {
-    "id": "feed-occ_bfaa0d1def9017fd0bb5",
+    "id": "feed-0fa3df7e2f2f829c6f7d",
+    "name": "VRChat に OPEN した #バーチャルピューロ『#MF文庫Jライブラリー』の ライブ ルームで毎日20時から観られる、クロミちゃんやモチポリたちの ライブ ステージをゆゆさんと見てきま…",
+    "start": "2026-12-05T11:00:00Z",
+    "end": null,
+    "organizer": "@hazumi_ai",
+    "worldName": "VRChat",
+    "genres": [
+      "LIVE"
+    ],
+    "url": "https://x.com/hazumi_ai/status/2128620732804674030?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "0fa3df7e2f2f829c6f7d",
+    "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-f8d6a8d323dff3a8b350",
+    "name": "明日 は21時から VRChat ！ 4者それぞれのバブル＆アフターバブルなイケイケミュージックが3時間、あっしーくんもめっしーくんもナウイ彼女もオバタリアンも全員集合だゾ！！ Group +…",
+    "start": "2026-12-05T12:00:00Z",
+    "end": null,
+    "organizer": "@dj_tsumugi",
+    "worldName": "VRChat",
+    "genres": [
+      "DJ"
+    ],
+    "url": "https://x.com/dj_tsumugi/status/2128701286296236259?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "f8d6a8d323dff3a8b350",
+    "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-9d79f4f8b5feb9d34929",
+    "name": "VRChat に OPEN した #バーチャルピューロ『#MF文庫Jライブラリー』の ライブ ルームで毎日20時から観られる、クロミちゃんやモチポリたちの ライブ ステージをゆゆさんと見てきま…",
+    "start": "2026-12-06T11:00:00Z",
+    "end": null,
+    "organizer": "@hazumi_ai",
+    "worldName": "VRChat",
+    "genres": [
+      "LIVE"
+    ],
+    "url": "https://x.com/hazumi_ai/status/2128620732804674030?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "9d79f4f8b5feb9d34929",
+    "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-occ_1a1e9fd8af7ee3449ad6",
     "name": "❄️ YSSストリートライブ in Vket 2026 Winter｜#YSS_ VRC ━━━━━━━━━━━━━━ 📅 12/6(日) 🕙 21:50 OPEN / 22:00 START…",
     "start": "2026-12-06T12:50:00Z",
     "end": null,
@@ -30,43 +120,43 @@
     "url": "https://x.com/VrcYss/status/2126288451087847442?utm_source=yjrealtime&utm_medium=search",
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
-    "upstreamId": "occ_bfaa0d1def9017fd0bb5",
+    "upstreamId": "occ_1a1e9fd8af7ee3449ad6",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
   },
   {
-    "id": "feed-4659a800b267719ffc42",
-    "name": "【次回 営業 日のご案内】 Club Moon Hopper Vol․85 12/6(sun) 21:50〜24:00 TimeTable DJ 22:00~ IprostaffNO (@LO…",
-    "start": "2026-12-06T12:50:00Z",
+    "id": "feed-db0f8b6f7f50fd21e5a8",
+    "name": "VRChat に OPEN した #バーチャルピューロ『#MF文庫Jライブラリー』の ライブ ルームで毎日20時から観られる、クロミちゃんやモチポリたちの ライブ ステージをゆゆさんと見てきま…",
+    "start": "2026-12-07T11:00:00Z",
     "end": null,
-    "organizer": "@ClubMoonHopper",
+    "organizer": "@hazumi_ai",
     "worldName": "VRChat",
     "genres": [
-      "DJ"
+      "LIVE"
     ],
-    "url": "https://x.com/ClubMoonHopper/status/2127724228481098093?utm_source=yjrealtime&utm_medium=search",
+    "url": "https://x.com/hazumi_ai/status/2128620732804674030?utm_source=yjrealtime&utm_medium=search",
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
-    "upstreamId": "4659a800b267719ffc42",
+    "upstreamId": "db0f8b6f7f50fd21e5a8",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
   },
   {
-    "id": "feed-157beb35eaa1c9430ad6",
-    "name": "第57回 VRChat 上でエロゲソング DJ をやる会 ――――――――――― 🗓️2026/12/11[fri] 🕘️21:00-25:00 JST ✨️✨️✨️ Group +✨️✨️✨…",
-    "start": "2026-12-10T20:00:00Z",
+    "id": "feed-c2ce140e893420bab271",
+    "name": "12/11(金)21時〜 開催 の VRChat 上でエロゲソング DJ をやる会 vol.57に出演します！ 今回は Group +会なのでグループに入っていない方でも遊びに来れます。 良い…",
+    "start": "2026-12-11T12:00:00Z",
     "end": null,
-    "organizer": "@gildir07_vrc",
+    "organizer": "@eaglen24vr",
     "worldName": "VRChat",
     "genres": [
       "DJ"
     ],
-    "url": "https://x.com/gildir07_vrc/status/2128088727633465481?utm_source=yjrealtime&utm_medium=search",
+    "url": "https://x.com/eaglen24vr/status/2128426677500063778?utm_source=yjrealtime&utm_medium=search",
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
-    "upstreamId": "157beb35eaa1c9430ad6",
+    "upstreamId": "c2ce140e893420bab271",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
@@ -85,42 +175,6 @@
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
     "upstreamId": "1625e3d90b4128837a86",
-    "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-44dbb3e9e7715d7c2965",
-    "name": "12月はライブがあります!!12/13(日) VRChat 最大級 ライブイベント ⚔ Autonomy vol.4 ⚔in Vket 2026 Winter Day3です!!みんな観に来てく…",
-    "start": "2026-12-13T10:00:00Z",
-    "end": null,
-    "organizer": "@MC_tyawan",
-    "worldName": "VRChat",
-    "genres": [
-      "LIVE"
-    ],
-    "url": "https://x.com/MC_tyawan/status/2127387368688877994?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "44dbb3e9e7715d7c2965",
-    "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-7a2bda94ce8bb7d5f423",
-    "name": "#KeyHolderCrew #VRAutonomy #Vket #Vket2026Winter 【出演情報】 VRChat 最大級 ライブイベント 「Autonomy vol.4 in Vk…",
-    "start": "2026-12-13T12:30:00Z",
-    "end": null,
-    "organizer": "@KeyHolder_Crew",
-    "worldName": "VRChat",
-    "genres": [
-      "LIVE"
-    ],
-    "url": "https://x.com/KeyHolder_Crew/status/2124601314093232563?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "7a2bda94ce8bb7d5f423",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
