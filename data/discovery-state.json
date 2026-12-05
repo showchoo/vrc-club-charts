@@ -99,15 +99,15 @@
       "lastAttemptAt": "2026-12-05",
       "selected": 0,
       "eligible_ids": 0,
-      "elapsedSeconds": 42.6
+      "elapsedSeconds": 42.5
     }
   },
   "vrcmapRelatedSeedIndex": 14,
-  "siaVrNextIndex": 63,
-  "vrcmapSourceNextIndex": 3,
+  "siaVrNextIndex": 68,
+  "vrcmapSourceNextIndex": 4,
   "siaVrSecondaryIndexes": {
-    "sia_vr_music": 34,
-    "sia_vr_bar": 34
+    "sia_vr_music": 36,
+    "sia_vr_bar": 36
   },
   "lastDiscoveryAttempt": "2026-12-05",
   "discoveryStatus": "ok"
