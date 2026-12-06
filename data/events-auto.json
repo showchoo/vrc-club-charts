@@ -1,79 +1,7 @@
 [
   {
-    "id": "feed-6e2dc4d7e8bf4421fd03",
-    "name": "#アンセムアキバ 本日 の イベント はこちら！ VRchat バンドによるリアル ライブイベント @ 秋葉原 『🔇ミュートできない夜 -UNMUTED NIGHT-🔇』 📍ANTHEM AK…",
-    "start": "2026-12-05T05:50:00Z",
-    "end": null,
-    "organizer": "@anthemakiba",
-    "worldName": "VRChat",
-    "genres": [
-      "LIVE"
-    ],
-    "url": "https://x.com/anthemakiba/status/2129025621435261096?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "6e2dc4d7e8bf4421fd03",
-    "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-883334a8e977aeac13a3",
-    "name": "/／ 🗣 VRChat バンド リアル ライブイベント #ミュートできない夜 \\＼ 12/5(土) 14:50 開場 16:00開演 - 明日 開幕 - https://t.co/y0R7pa…",
-    "start": "2026-12-05T05:50:00Z",
-    "end": null,
-    "organizer": "@whocares_vrc",
-    "worldName": "VRChat",
-    "genres": [
-      "LIVE"
-    ],
-    "url": "https://x.com/whocares_vrc/status/2128746128317247585?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "883334a8e977aeac13a3",
-    "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-7dce75bb809e35e0f314",
-    "name": "明日 21:00より 開催 します！ よろしければお越しください！ まだ VRChat で DJ の イベント に 参加 したことない方いましたらぜひ！ 最高の時間をご提供いたします。 みんな…",
-    "start": "2026-12-05T12:00:00Z",
-    "end": null,
-    "organizer": "@clubshark1234",
-    "worldName": "VRChat",
-    "genres": [
-      "DJ"
-    ],
-    "url": "https://x.com/clubshark1234/status/2128776335623676343?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "7dce75bb809e35e0f314",
-    "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-dc832906caa6214308fc",
-    "name": "【 告知 】 2026年12月5日23時〜 わたしのフレンドさんが土曜日夜に 開催 してる VRCイベント ！！ 和菓子BARぼたもちくんにて DJ します🐈️🐾 良かったら聴きにきてね！ 今…",
-    "start": "2026-12-05T14:00:00Z",
-    "end": null,
-    "organizer": "@chise1010",
-    "worldName": "VRChat",
-    "genres": [
-      "DJ"
-    ],
-    "url": "https://x.com/chise1010/status/2128811174770708536?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "dc832906caa6214308fc",
-    "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-occ_1a1e9fd8af7ee3449ad6",
-    "name": "❄️ YSSストリートライブ in Vket 2026 Winter｜#YSS_ VRC ━━━━━━━━━━━━━━ 📅 12/6(日) 🕙 21:50 OPEN / 22:00 START…",
+    "id": "feed-occ_e55c49bc42bf9562af0d",
+    "name": "❄️ YSSストリート ライブ in Vket 2026 Winter ━━━━━━━━━━━━━━ #YSS_ VRC 📅 12/6(日) 🕙 21:50 OPEN / 22:00 STAR…",
     "start": "2026-12-06T12:50:00Z",
     "end": null,
     "organizer": "@VrcYss",
@@ -81,10 +9,10 @@
     "genres": [
       "LIVE"
     ],
-    "url": "https://x.com/VrcYss/status/2126288451087847442?utm_source=yjrealtime&utm_medium=search",
+    "url": "https://x.com/VrcYss/status/2129051626753392842?utm_source=yjrealtime&utm_medium=search",
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
-    "upstreamId": "occ_1a1e9fd8af7ee3449ad6",
+    "upstreamId": "occ_e55c49bc42bf9562af0d",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
@@ -110,7 +38,7 @@
   },
   {
     "id": "feed-1ba8277f5a6451007b13",
-    "name": "【 開催告知 】 RAVECHO ADMISSION! Vol.3 🚨12/10(木) 21:00 🚨 各 DJ が担当アーティスト縛りで挑む コンセプト DJイベント ！ 「30分でアーティ…",
+    "name": "【 開催告知 】 RAVECHO ADMISSION! Vol.3 🚨12/10(木) 21:00 🚨 各DJが担当アーティスト縛りで挑む コンセプトDJイベント！ 「30分でアーティストの魅…",
     "start": "2026-12-10T12:00:00Z",
     "end": null,
     "organizer": "@RAVEcho2026",
@@ -124,6 +52,24 @@
     "sourceProvider": "cast_event_cal",
     "upstreamId": "1ba8277f5a6451007b13",
     "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-ccb623b54d938354aff0",
+    "name": "⋰ ＊ASTERISK in Virtual Sanrio Puroland 配信チケット販売中🎫 ⋱ 🌟12/12(土)🌟 第1 公演 18:00～ / 第2 公演 20:00～ #アップラ…",
+    "start": "2026-12-12T09:00:00Z",
+    "end": null,
+    "organizer": "@tv_asahi_douga",
+    "worldName": "VRChat",
+    "genres": [
+      "LIVE"
+    ],
+    "url": "https://x.com/tv_asahi_douga/status/2129123609478299843?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "ccb623b54d938354aff0",
+    "upstreamCategory": "performance",
     "autoImported": true,
     "confidence": 0.9
   },
