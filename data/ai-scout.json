@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:46:39+00:00",
+  "updatedAt": "2026-12-06T00:57:04+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
@@ -552,6 +552,18 @@
   ],
   "candidates": [
     {
+      "id": "wrld_b2d9f284-3a77-4a8a-a58e-f8427f87ba79",
+      "name": "Club Orion",
+      "author": "AcChosen",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK",
+        "LIGHTING",
+        "STAGE"
+      ],
+      "url": "worlds/wrld_b2d9f284-3a77-4a8a-a58e-f8427f87ba79.html"
+    },
+    {
       "id": "wrld_72475299-c91a-4bc9-88a5-4e1f31dc898b",
       "name": "Apocalyptic City 2",
       "author": "Unknown",
@@ -606,17 +618,6 @@
       "url": "worlds/wrld_1910ed89-05b9-44e7-b127-9a69b8b976be.html"
     },
     {
-      "id": "wrld_856c161d-b995-4349-8a72-d10ad498300a",
-      "name": "Oh's Party Ballroom",
-      "author": "emymin",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK",
-        "STAGE"
-      ],
-      "url": "worlds/wrld_856c161d-b995-4349-8a72-d10ad498300a.html"
-    },
-    {
       "id": "wrld_23b69c26-2362-4aee-87f6-b6436c0fcc03",
       "name": "Tiny Days",
       "author": "Unknown",
@@ -651,6 +652,16 @@
       "url": "worlds/wrld_720dce63-a9a7-4f95-af91-3ab9ad7801a9.html"
     },
     {
+      "id": "wrld_099295a5-d221-4128-8f01-55cd81d71839",
+      "name": "Audiolinkバチバチワールド",
+      "author": "しゃちょー",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_099295a5-d221-4128-8f01-55cd81d71839.html"
+    },
+    {
       "id": "wrld_950a1c35-8d2e-4c44-8fa4-239b989ac4c6",
       "name": "Cafe＆Club CYBERIA",
       "author": "PhysisKITE",
@@ -661,24 +672,14 @@
       "url": "worlds/wrld_950a1c35-8d2e-4c44-8fa4-239b989ac4c6.html"
     },
     {
-      "id": "wrld_ac0d4b09-01b9-4efa-84b6-99e6113f51fe",
-      "name": "Club Jinja",
-      "author": "はるみやにき",
+      "id": "wrld_9d0f0e14-f5cb-44ac-9022-86b701fa353e",
+      "name": "Club Cybercore",
+      "author": "Βigby",
       "sourceType": "catalog",
       "signals": [
-        "AUDIOLINK"
+        "CYBER"
       ],
-      "url": "worlds/wrld_ac0d4b09-01b9-4efa-84b6-99e6113f51fe.html"
-    },
-    {
-      "id": "wrld_40989115-5a3f-41ef-afbc-50e5ac9c4462",
-      "name": "Club Rayne",
-      "author": "Candy Rayne",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_40989115-5a3f-41ef-afbc-50e5ac9c4462.html"
+      "url": "worlds/wrld_9d0f0e14-f5cb-44ac-9022-86b701fa353e.html"
     },
     {
       "id": "wrld_99056035-58bd-4ad7-8edd-e90360312490",
@@ -799,7 +800,7 @@
       "status": "assessed"
     },
     "wrld_856c161d-b995-4349-8a72-d10ad498300a": {
-      "checkedAt": "2026-11-29T00:34:23+00:00",
+      "checkedAt": "2026-12-06T00:56:58+00:00",
       "status": "assessed"
     },
     "wrld_cb038e55-713b-4aa7-a1d2-d4f37a403c92": {
@@ -831,7 +832,7 @@
       "status": "assessed"
     },
     "wrld_ac0d4b09-01b9-4efa-84b6-99e6113f51fe": {
-      "checkedAt": "2026-11-29T00:34:43+00:00",
+      "checkedAt": "2026-12-06T00:57:02+00:00",
       "status": "assessed"
     },
     "wrld_e8fbbc7b-6196-478d-b5c9-8ef884b56f4a": {
@@ -839,7 +840,7 @@
       "status": "assessed"
     },
     "wrld_40989115-5a3f-41ef-afbc-50e5ac9c4462": {
-      "checkedAt": "2026-11-28T01:56:42+00:00",
+      "checkedAt": "2026-12-06T00:57:04+00:00",
       "status": "assessed"
     },
     "wrld_99056035-58bd-4ad7-8edd-e90360312490": {
@@ -983,7 +984,7 @@
       "status": "assessed"
     },
     "wrld_950a1c35-8d2e-4c44-8fa4-239b989ac4c6": {
-      "checkedAt": "2026-11-29T00:34:31+00:00",
+      "checkedAt": "2026-12-06T00:57:00+00:00",
       "status": "insufficient-image"
     },
     "wrld_0a2ce717-688c-4bcd-857f-37491f6dc808": {
