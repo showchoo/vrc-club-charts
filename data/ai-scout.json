@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-07T01:11:38+00:00",
+  "updatedAt": "2026-12-08T06:26:05+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
   "summary": {
-    "totalCandidates": 209,
+    "totalCandidates": 202,
     "assessed": 24,
-    "newAssessments": 3,
-    "pending": 182
+    "newAssessments": 0,
+    "pending": 178
   },
   "scored": [
     {
@@ -564,14 +564,6 @@
       "url": "worlds/wrld_b2d9f284-3a77-4a8a-a58e-f8427f87ba79.html"
     },
     {
-      "id": "wrld_72475299-c91a-4bc9-88a5-4e1f31dc898b",
-      "name": "Apocalyptic City 2",
-      "author": "Unknown",
-      "sourceType": "discovery",
-      "signals": [],
-      "url": "https://vrcmap.com/world/wrld_72475299-c91a-4bc9-88a5-4e1f31dc898b"
-    },
-    {
       "id": "wrld_95883f50-4838-4cea-9e80-3347c5caaf5e",
       "name": "Club Deviate",
       "author": "TOTC",
@@ -581,30 +573,6 @@
         "EXPERIMENTAL"
       ],
       "url": "worlds/wrld_95883f50-4838-4cea-9e80-3347c5caaf5e.html"
-    },
-    {
-      "id": "wrld_9fa96837-7a80-4fc3-869a-d636a75c81bb",
-      "name": "Disney Dreams",
-      "author": "Unknown",
-      "sourceType": "discovery",
-      "signals": [],
-      "url": "https://vrcmap.com/world/wrld_9fa96837-7a80-4fc3-869a-d636a75c81bb"
-    },
-    {
-      "id": "wrld_f405989d-35da-4f97-9815-555aeb575844",
-      "name": "DVD安売王 – Video and Book Store",
-      "author": "Unknown",
-      "sourceType": "discovery",
-      "signals": [],
-      "url": "https://vrcmap.com/world/wrld_f405989d-35da-4f97-9815-555aeb575844"
-    },
-    {
-      "id": "wrld_ecbf90a7-5d86-4510-8ea4-4e6944c0358f",
-      "name": "Hotel SASAGRANDE",
-      "author": "Unknown",
-      "sourceType": "discovery",
-      "signals": [],
-      "url": "https://vrcmap.com/world/wrld_ecbf90a7-5d86-4510-8ea4-4e6944c0358f"
     },
     {
       "id": "wrld_1910ed89-05b9-44e7-b127-9a69b8b976be",
@@ -627,30 +595,6 @@
         "STAGE"
       ],
       "url": "worlds/wrld_856c161d-b995-4349-8a72-d10ad498300a.html"
-    },
-    {
-      "id": "wrld_23b69c26-2362-4aee-87f6-b6436c0fcc03",
-      "name": "Tiny Days",
-      "author": "Unknown",
-      "sourceType": "discovery",
-      "signals": [],
-      "url": "https://vrcmap.com/world/wrld_23b69c26-2362-4aee-87f6-b6436c0fcc03"
-    },
-    {
-      "id": "wrld_cb24b0cd-6b84-4044-bcef-7a7a0ed4071d",
-      "name": "わたしのおうち",
-      "author": "Unknown",
-      "sourceType": "discovery",
-      "signals": [],
-      "url": "https://vrcmap.com/world/wrld_cb24b0cd-6b84-4044-bcef-7a7a0ed4071d"
-    },
-    {
-      "id": "wrld_5afa5c1e-6ee5-4c75-aebb-31a9f815a660",
-      "name": "バチボコバトルアリーナ Bachi-Boko Battle Arena",
-      "author": "Unknown",
-      "sourceType": "discovery",
-      "signals": [],
-      "url": "https://vrcmap.com/world/wrld_5afa5c1e-6ee5-4c75-aebb-31a9f815a660"
     },
     {
       "id": "wrld_720dce63-a9a7-4f95-af91-3ab9ad7801a9",
@@ -711,6 +655,36 @@
         "AUDIOLINK"
       ],
       "url": "worlds/wrld_40989115-5a3f-41ef-afbc-50e5ac9c4462.html"
+    },
+    {
+      "id": "wrld_99056035-58bd-4ad7-8edd-e90360312490",
+      "name": "Consilium",
+      "author": "Tsuβaki",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_99056035-58bd-4ad7-8edd-e90360312490.html"
+    },
+    {
+      "id": "wrld_cadc17a9-1c49-4c8c-b8dd-40e648794e80",
+      "name": "DanceStage",
+      "author": "Asaka․",
+      "sourceType": "catalog",
+      "signals": [
+        "STAGE"
+      ],
+      "url": "worlds/wrld_cadc17a9-1c49-4c8c-b8dd-40e648794e80.html"
+    },
+    {
+      "id": "wrld_93b579a8-2e50-40a1-96c2-42aadf03d19f",
+      "name": "Decibel Vault VR Event Center",
+      "author": "SoundInVolumes",
+      "sourceType": "catalog",
+      "signals": [
+        "STAGE"
+      ],
+      "url": "worlds/wrld_93b579a8-2e50-40a1-96c2-42aadf03d19f.html"
     },
     {
       "id": "wrld_b0f29164-495d-443b-869d-afc6bc99e3f2",
@@ -781,6 +755,46 @@
         "AUDIOLINK"
       ],
       "url": "worlds/wrld_eb503f20-2270-4ecb-8622-9ecf080ea51f.html"
+    },
+    {
+      "id": "wrld_5927be27-1e70-4f4a-98fb-439d343933ed",
+      "name": "stadium rave A （audiolink party world ）",
+      "author": "ALDUMGAMES",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_5927be27-1e70-4f4a-98fb-439d343933ed.html"
+    },
+    {
+      "id": "wrld_7ba19072-cf2e-4fbb-b18e-644666e4a19d",
+      "name": "The Deep Dusk - Magic Land Mod",
+      "author": "Lydia K",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_7ba19072-cf2e-4fbb-b18e-644666e4a19d.html"
+    },
+    {
+      "id": "wrld_3b6d25b1-8dfd-4e92-b66b-a67075953cf8",
+      "name": "The Ruiners Club Venue［BETA VERSION］",
+      "author": "Ａｒｔｉ",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_3b6d25b1-8dfd-4e92-b66b-a67075953cf8.html"
+    },
+    {
+      "id": "wrld_aa51adba-1554-4d53-b9a5-fa1501ed32d2",
+      "name": "TUBE VR - IN THE DANCE",
+      "author": "Hadean",
+      "sourceType": "catalog",
+      "signals": [
+        "IMMERSIVE"
+      ],
+      "url": "worlds/wrld_aa51adba-1554-4d53-b9a5-fa1501ed32d2.html"
     }
   ],
   "attempts": {
@@ -853,8 +867,8 @@
       "status": "assessed"
     },
     "wrld_b0f29164-495d-443b-869d-afc6bc99e3f2": {
-      "checkedAt": "2026-11-30T01:18:27+00:00",
-      "status": "assessed"
+      "checkedAt": "2026-12-08T06:26:05+00:00",
+      "status": "provider-unavailable"
     },
     "wrld_d0cf5a00-cf53-4188-8bc1-a36fb9f6e9a6": {
       "checkedAt": "2026-11-15T23:22:44+00:00",
