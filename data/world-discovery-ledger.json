@@ -699,7 +699,7 @@
     "authorHint": "",
     "firstSeenAt": "2026-12-01",
     "lastSeenAt": "2026-12-08",
-    "status": "pending",
+    "status": "historical",
     "evidence": [
       {
         "source": "sia_vr_club",
@@ -1799,7 +1799,7 @@
     "authorHint": "",
     "firstSeenAt": "2026-11-28",
     "lastSeenAt": "2026-12-08",
-    "status": "pending",
+    "status": "historical",
     "evidence": [
       {
         "source": "sia_vr_club",
@@ -2159,7 +2159,7 @@
     "authorHint": "",
     "firstSeenAt": "2026-11-29",
     "lastSeenAt": "2026-12-08",
-    "status": "pending",
+    "status": "historical",
     "evidence": [
       {
         "source": "sia_vr_club",
@@ -2971,7 +2971,7 @@
     "authorHint": "",
     "firstSeenAt": "2026-11-28",
     "lastSeenAt": "2026-12-08",
-    "status": "pending",
+    "status": "historical",
     "evidence": [
       {
         "source": "sia_vr_club",
@@ -3727,7 +3727,7 @@
     "authorHint": "",
     "firstSeenAt": "2026-12-02",
     "lastSeenAt": "2026-12-08",
-    "status": "pending",
+    "status": "historical",
     "evidence": [
       {
         "source": "sia_vr_club",
@@ -4201,7 +4201,7 @@
     "authorHint": "",
     "firstSeenAt": "2026-12-01",
     "lastSeenAt": "2026-12-08",
-    "status": "pending",
+    "status": "historical",
     "evidence": [
       {
         "source": "sia_vr_club",
@@ -4351,7 +4351,7 @@
     "authorHint": "",
     "firstSeenAt": "2026-11-28",
     "lastSeenAt": "2026-12-08",
-    "status": "pending",
+    "status": "historical",
     "evidence": [
       {
         "source": "sia_vr_club",
