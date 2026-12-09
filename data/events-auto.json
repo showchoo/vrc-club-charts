@@ -1,80 +1,6 @@
 [
   {
-    "id": "feed-474b0b0bf78a73d0a590",
-    "name": "Quest Dance party Club No.287 [ VRC Quest対応DJイベント] 📅12月08日(火) OPEN 20:40 JST～ START 21:00 JST～ 今…",
-    "start": "2026-12-08T11:40:00Z",
-    "end": null,
-    "organizer": "@ClubDanceparty",
-    "worldName": "VRChat",
-    "genres": [
-      "DJ",
-      "DANCE"
-    ],
-    "url": "https://x.com/ClubDanceparty/status/2128774853788614959?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "474b0b0bf78a73d0a590",
-    "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-dfeb699cb22b82859ab8",
-    "name": "本日VRChatイベント 「夢川ゅか生誕 ライブ 2026」あります！ ぜひお越しください！ 21:45～ OPEN で、JPTOWNのpublicインスタンスで行います。 HK2（KUSAA…",
-    "start": "2026-12-08T12:45:00Z",
-    "end": null,
-    "organizer": "@WAROSTUDIOGAMES",
-    "worldName": "VRChat",
-    "genres": [
-      "LIVE"
-    ],
-    "url": "https://x.com/WAROSTUDIOGAMES/status/2130105079881400761?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "dfeb699cb22b82859ab8",
-    "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-1ba8277f5a6451007b13",
-    "name": "【 開催告知 】 RAVECHO ADMISSION! Vol.3 🚨12/10(木) 21:00 🚨 各DJが担当アーティスト縛りで挑む コンセプトDJイベント！ 「30分でアーティストの魅…",
-    "start": "2026-12-10T12:00:00Z",
-    "end": null,
-    "organizer": "@RAVEcho2026",
-    "worldName": "VRChat",
-    "genres": [
-      "DJ",
-      "RAVE"
-    ],
-    "url": "https://x.com/RAVEcho2026/status/2128844641877512460?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "1ba8277f5a6451007b13",
-    "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-91173381971975f7406e",
-    "name": "VRChat アニソン DJイベント ▶ DJ アニメくん 第10話 📅12/11(金) 21:00 open 🗺️#Vmotion dアニメみたいな顔をしていたら DJ オファーをいただいた…",
-    "start": "2026-12-11T12:00:00Z",
-    "end": null,
-    "organizer": "@kahuseki",
-    "worldName": "VRChat",
-    "genres": [
-      "DJ"
-    ],
-    "url": "https://x.com/kahuseki/status/2129912171425652797?utm_source=yjrealtime&utm_medium=search",
-    "source": "KAFKA2306/cast_event_cal public event feed",
-    "sourceProvider": "cast_event_cal",
-    "upstreamId": "91173381971975f7406e",
-    "upstreamCategory": "music",
-    "autoImported": true,
-    "confidence": 0.9
-  },
-  {
-    "id": "feed-occ_467436b672bb4c058837",
+    "id": "feed-occ_3419980af7a4e7d438f6",
     "name": "❖━━━＼出演者PR動画公開！／━━━❖ 【Vket公認】 VRChat 最大級 ライブイベント ⚔ Autonomy vol.4 ⚔ in Vket 2026 Winter ❖━━━━━━━…",
     "start": "2026-12-11T17:20:00Z",
     "end": null,
@@ -83,16 +9,16 @@
     "genres": [
       "LIVE"
     ],
-    "url": "https://x.com/AUTONOMY_event/status/2129863512520278524?utm_source=yjrealtime&utm_medium=search",
+    "url": "https://x.com/AUTONOMY_event/status/2130225874826039778?utm_source=yjrealtime&utm_medium=search",
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
-    "upstreamId": "occ_467436b672bb4c058837",
+    "upstreamId": "occ_3419980af7a4e7d438f6",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
   },
   {
-    "id": "feed-occ_0474af6c63d3b6752ab2",
+    "id": "feed-occ_56afbb708ffc2befc4b4",
     "name": "❖━━━＼出演者PR動画公開！／━━━❖ 【Vket公認】 VRChat 最大級 ライブイベント ⚔ Autonomy vol.4 ⚔ in Vket 2026 Winter ❖━━━━━━━…",
     "start": "2026-12-11T18:20:00Z",
     "end": null,
@@ -101,11 +27,47 @@
     "genres": [
       "LIVE"
     ],
-    "url": "https://x.com/AUTONOMY_event/status/2129772901343879181?utm_source=yjrealtime&utm_medium=search",
+    "url": "https://x.com/AUTONOMY_event/status/2130135287594705097?utm_source=yjrealtime&utm_medium=search",
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
-    "upstreamId": "occ_0474af6c63d3b6752ab2",
+    "upstreamId": "occ_56afbb708ffc2befc4b4",
     "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-d13f484abf8ba5d90bca",
+    "name": "【LIVE 告知 】 ついに今週末！ 開場 は17:30からでーす！ VRChat 最大級 ライブイベント ⚔ Autonomy vol.4 ⚔ in Vket 2026 Winter 🗓 開…",
+    "start": "2026-12-11T18:20:00Z",
+    "end": null,
+    "organizer": "@Deden_VRC",
+    "worldName": "VRChat",
+    "genres": [
+      "LIVE"
+    ],
+    "url": "https://x.com/Deden_VRC/status/2129783196044927464?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "d13f484abf8ba5d90bca",
+    "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-ccb623b54d938354aff0",
+    "name": "⋰ ＊ASTERISK in Virtual Sanrio Puroland 配信チケット販売中🎫 ⋱ 🌟12/12(土)🌟 第1 公演 18:00～ / 第2 公演 20:00～ #アップラ…",
+    "start": "2026-12-12T09:00:00Z",
+    "end": null,
+    "organizer": "@tv_asahi_douga",
+    "worldName": "VRChat",
+    "genres": [
+      "LIVE"
+    ],
+    "url": "https://x.com/tv_asahi_douga/status/2129123609478299843?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "ccb623b54d938354aff0",
+    "upstreamCategory": "performance",
     "autoImported": true,
     "confidence": 0.9
   },
@@ -129,7 +91,7 @@
   },
   {
     "id": "feed-842ba0f74a4c271e17b9",
-    "name": "💕VKET 路上 ライブ 💕 📅 12.13 SUN/日 🕙 22:00 JST OPEN 🎀 VRChat ｜ Group + / TENSHI.3907 ‼️ YouTube https:…",
+    "name": "💕VKET 路上ライブ💕 📅 12.13 SUN/日 🕙 22:00 JST OPEN 🎀 VRChat ｜ Group + / TENSHI.3907 ‼️ YouTube https://…",
     "start": "2026-12-13T13:00:00Z",
     "end": null,
     "organizer": "@TennyoYuiVRIDOL",
@@ -142,6 +104,24 @@
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
     "upstreamId": "842ba0f74a4c271e17b9",
+    "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-82a3c30b685d4e77bfc5",
+    "name": "#詠羽あう生誕祭2026 第二弾 VRChat イマーシブ ライブイベント 『 _ho? 』 #詠羽あう生誕ライブ2026 2026.12.15 OPEN 21:45 START 22:00 …",
+    "start": "2026-12-15T12:45:00Z",
+    "end": null,
+    "organizer": "@EiuAu_",
+    "worldName": "VRChat",
+    "genres": [
+      "LIVE"
+    ],
+    "url": "https://x.com/EiuAu_/status/2129501555921739958?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "82a3c30b685d4e77bfc5",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
