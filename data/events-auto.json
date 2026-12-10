@@ -1,6 +1,6 @@
 [
   {
-    "id": "feed-occ_3419980af7a4e7d438f6",
+    "id": "feed-occ_62ed0d72dc23312f2f9f",
     "name": "❖━━━＼出演者PR動画公開！／━━━❖ 【Vket公認】 VRChat 最大級 ライブイベント ⚔ Autonomy vol.4 ⚔ in Vket 2026 Winter ❖━━━━━━━…",
     "start": "2026-12-11T17:20:00Z",
     "end": null,
@@ -9,16 +9,16 @@
     "genres": [
       "LIVE"
     ],
-    "url": "https://x.com/AUTONOMY_event/status/2130225874826039778?utm_source=yjrealtime&utm_medium=search",
+    "url": "https://x.com/AUTONOMY_event/status/2130588276927115487?utm_source=yjrealtime&utm_medium=search",
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
-    "upstreamId": "occ_3419980af7a4e7d438f6",
+    "upstreamId": "occ_62ed0d72dc23312f2f9f",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
   },
   {
-    "id": "feed-occ_56afbb708ffc2befc4b4",
+    "id": "feed-occ_865ea2164a20eea9a264",
     "name": "❖━━━＼出演者PR動画公開！／━━━❖ 【Vket公認】 VRChat 最大級 ライブイベント ⚔ Autonomy vol.4 ⚔ in Vket 2026 Winter ❖━━━━━━━…",
     "start": "2026-12-11T18:20:00Z",
     "end": null,
@@ -27,10 +27,10 @@
     "genres": [
       "LIVE"
     ],
-    "url": "https://x.com/AUTONOMY_event/status/2130135287594705097?utm_source=yjrealtime&utm_medium=search",
+    "url": "https://x.com/AUTONOMY_event/status/2130588269322613239?utm_source=yjrealtime&utm_medium=search",
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
-    "upstreamId": "occ_56afbb708ffc2befc4b4",
+    "upstreamId": "occ_865ea2164a20eea9a264",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
@@ -55,7 +55,7 @@
   },
   {
     "id": "feed-ccb623b54d938354aff0",
-    "name": "⋰ ＊ASTERISK in Virtual Sanrio Puroland 配信チケット販売中🎫 ⋱ 🌟12/12(土)🌟 第1 公演 18:00～ / 第2 公演 20:00～ #アップラ…",
+    "name": "⋰ ＊ASTERISK in Virtual Sanrio Puroland 配信チケット販売中🎫 ⋱ 🌟12/12(土)🌟 第1公演18:00～ / 第2公演 20:00～ #アップランド …",
     "start": "2026-12-12T09:00:00Z",
     "end": null,
     "organizer": "@tv_asahi_douga",
@@ -85,6 +85,24 @@
     "source": "KAFKA2306/cast_event_cal public event feed",
     "sourceProvider": "cast_event_cal",
     "upstreamId": "1625e3d90b4128837a86",
+    "upstreamCategory": "music",
+    "autoImported": true,
+    "confidence": 0.9
+  },
+  {
+    "id": "feed-78f6cf97c948ba385dca",
+    "name": "@sutanmiJPN VRChat 上で大喜利 イベント を企画・運営しております、inu_noyo1と申します。 これまで 大会 や ライブイベント などを 開催 しており、直近では12月…",
+    "start": "2026-12-13T12:00:00Z",
+    "end": null,
+    "organizer": "@inu_noyo1",
+    "worldName": "VRChat",
+    "genres": [
+      "LIVE"
+    ],
+    "url": "https://x.com/inu_noyo1/status/2130536789568082043?utm_source=yjrealtime&utm_medium=search",
+    "source": "KAFKA2306/cast_event_cal public event feed",
+    "sourceProvider": "cast_event_cal",
+    "upstreamId": "78f6cf97c948ba385dca",
     "upstreamCategory": "music",
     "autoImported": true,
     "confidence": 0.9
