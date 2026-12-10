@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-09T04:06:28+00:00",
+  "updatedAt": "2026-12-10T08:16:34+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
   "summary": {
     "totalCandidates": 202,
     "assessed": 24,
-    "newAssessments": 4,
-    "pending": 174
+    "newAssessments": 3,
+    "pending": 175
   },
   "scored": [
     {
@@ -575,6 +575,17 @@
       "url": "worlds/wrld_95883f50-4838-4cea-9e80-3347c5caaf5e.html"
     },
     {
+      "id": "wrld_1910ed89-05b9-44e7-b127-9a69b8b976be",
+      "name": "Neptune Night Club",
+      "author": "Plutto2Times",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK",
+        "STAGE"
+      ],
+      "url": "worlds/wrld_1910ed89-05b9-44e7-b127-9a69b8b976be.html"
+    },
+    {
       "id": "wrld_856c161d-b995-4349-8a72-d10ad498300a",
       "name": "Oh's Party Ballroom",
       "author": "emymin",
@@ -676,6 +687,36 @@
       "url": "worlds/wrld_93b579a8-2e50-40a1-96c2-42aadf03d19f.html"
     },
     {
+      "id": "wrld_b0f29164-495d-443b-869d-afc6bc99e3f2",
+      "name": "Girl's night",
+      "author": "Ame୨୧",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_b0f29164-495d-443b-869d-afc6bc99e3f2.html"
+    },
+    {
+      "id": "wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89",
+      "name": "Lights Out Night Club",
+      "author": "Lights Out Host",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89.html"
+    },
+    {
+      "id": "wrld_53631603-d238-43f5-bb72-c71b63d16c50",
+      "name": "LIQUID ˸ LAB",
+      "author": "Italiandogs",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_53631603-d238-43f5-bb72-c71b63d16c50.html"
+    },
+    {
       "id": "wrld_5ba82632-3195-4358-b8f7-e0e63983abb6",
       "name": "LOST COLONY RAVE V2.5",
       "author": "booploops",
@@ -684,36 +725,6 @@
         "AUDIOLINK"
       ],
       "url": "worlds/wrld_5ba82632-3195-4358-b8f7-e0e63983abb6.html"
-    },
-    {
-      "id": "wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682",
-      "name": "Neon Catnip - Customizable DJ Venue",
-      "author": "DJ Megu",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682.html"
-    },
-    {
-      "id": "wrld_3dddfdf9-08dd-48c1-8045-2933d48932ab",
-      "name": "Shatoo's Dance Stage",
-      "author": "Shatoo",
-      "sourceType": "catalog",
-      "signals": [
-        "STAGE"
-      ],
-      "url": "worlds/wrld_3dddfdf9-08dd-48c1-8045-2933d48932ab.html"
-    },
-    {
-      "id": "wrld_eb503f20-2270-4ecb-8622-9ecf080ea51f",
-      "name": "Solitude （Club Set）",
-      "author": "Atom_ilalia",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_eb503f20-2270-4ecb-8622-9ecf080ea51f.html"
     },
     {
       "id": "wrld_5927be27-1e70-4f4a-98fb-439d343933ed",
@@ -780,14 +791,6 @@
       "sourceType": "catalog",
       "signals": [],
       "url": "worlds/wrld_252e3107-9ae4-4513-a17a-321909162e21.html"
-    },
-    {
-      "id": "wrld_953570c1-565f-464d-bf22-cfaea7a8b5f1",
-      "name": "A․venue Pub",
-      "author": "Reava_レイ",
-      "sourceType": "catalog",
-      "signals": [],
-      "url": "worlds/wrld_953570c1-565f-464d-bf22-cfaea7a8b5f1.html"
     }
   ],
   "attempts": {
@@ -880,7 +883,7 @@
       "status": "assessed"
     },
     "wrld_5ba82632-3195-4358-b8f7-e0e63983abb6": {
-      "checkedAt": "2026-12-01T08:57:10+00:00",
+      "checkedAt": "2026-12-10T08:16:25+00:00",
       "status": "insufficient-image"
     },
     "wrld_7da653ea-7eab-432a-90ba-fa158398d47e": {
@@ -888,7 +891,7 @@
       "status": "assessed"
     },
     "wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682": {
-      "checkedAt": "2026-12-02T15:36:33+00:00",
+      "checkedAt": "2026-12-10T08:16:28+00:00",
       "status": "assessed"
     },
     "wrld_c292785c-0700-449a-9963-2dd97dc3fa83": {
@@ -896,7 +899,7 @@
       "status": "assessed"
     },
     "wrld_eb503f20-2270-4ecb-8622-9ecf080ea51f": {
-      "checkedAt": "2026-12-02T15:36:36+00:00",
+      "checkedAt": "2026-12-10T08:16:34+00:00",
       "status": "assessed"
     },
     "wrld_5927be27-1e70-4f4a-98fb-439d343933ed": {
@@ -1012,7 +1015,7 @@
       "status": "assessed"
     },
     "wrld_3dddfdf9-08dd-48c1-8045-2933d48932ab": {
-      "checkedAt": "2026-11-30T01:18:32+00:00",
+      "checkedAt": "2026-12-10T08:16:30+00:00",
       "status": "assessed"
     },
     "wrld_2760e034-4ef5-49c8-bcb3-035734df721d": {
