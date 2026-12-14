@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "wrld_aebb1bc8-dc91-4228-855a-4b77c5455f85",
+    "name": "脱出ゲーム”殺人アクアリウムからの脱出”",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260514",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2026-12-14",
+    "lastSeenAt": "2026-12-14"
+  }
+]
