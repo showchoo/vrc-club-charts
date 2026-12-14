@@ -1542,6 +1542,49 @@
       }
     },
     {
+      "id": "wrld_980770fa-673c-41bd-86ac-5394fab2cc41",
+      "name": "EL REGGAETION ROOM",
+      "author": "AlyKat128",
+      "genres": [
+        "MUSIC",
+        "DJ",
+        "QUEST"
+      ],
+      "officialTags": [],
+      "source": null,
+      "editorialStatus": "unreviewed",
+      "chartEligible": true,
+      "djStreamVerification": null,
+      "djStreamTested": false,
+      "djStreamOwnerConfirmed": false,
+      "ownerStreamConfirmation": null,
+      "publicationBasis": "dj-tag",
+      "releaseStatus": null,
+      "availabilityStatus": "available",
+      "thumbnail": null,
+      "capacity": null,
+      "recommendedCapacity": null,
+      "worldUpdatedAt": null,
+      "totals": {
+        "visits": null,
+        "favorites": null
+      },
+      "weekly": {
+        "visits": null,
+        "favorites": null
+      },
+      "scores": {
+        "trending": 0.0,
+        "craftsmanship": null,
+        "overall": null
+      },
+      "movement": {
+        "overall": null,
+        "trending": null,
+        "craftsmanship": null
+      }
+    },
+    {
       "id": "wrld_e87009dc-b7c1-421f-9865-31e99d8af30d",
       "name": "Encode",
       "author": "iron biscuit",
