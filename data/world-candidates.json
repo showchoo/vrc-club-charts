@@ -14,5 +14,53 @@
     ],
     "firstDiscoveredAt": "2026-12-14",
     "lastSeenAt": "2026-12-14"
+  },
+  {
+    "id": "wrld_dd0b8bab-eebd-4cdc-9b05-ee47749dd37d",
+    "name": "BeamSaberTest",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-230484",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2026-12-15",
+    "lastSeenAt": "2026-12-15"
+  },
+  {
+    "id": "wrld_8c1a772a-d447-4ecf-8dbc-3ad7e959a79b",
+    "name": "雪燈りの聖夜",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260571",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2026-12-15",
+    "lastSeenAt": "2026-12-15"
+  },
+  {
+    "id": "wrld_9533f4e3-9c2b-433a-93ea-93e9d607efb2",
+    "name": "魔法を描いて遊べる！PvE⁄PvPゲームワールド ⁄ Celestine Magical Colosseum – Game World",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260511",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2026-12-15",
+    "lastSeenAt": "2026-12-15"
   }
 ]

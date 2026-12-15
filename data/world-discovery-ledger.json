@@ -2576,6 +2576,22 @@
     ]
   },
   {
+    "id": "wrld_8c1a772a-d447-4ecf-8dbc-3ad7e959a79b",
+    "name": "雪燈りの聖夜",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-15",
+    "lastSeenAt": "2026-12-15",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260571",
+        "firstSeenAt": "2026-12-15",
+        "lastSeenAt": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "wrld_8cd61e99-e566-41f4-9bfc-26f1d85c4166",
     "name": "カラクリクラブ",
     "authorHint": "COMA․",
@@ -2802,6 +2818,22 @@
         "ref": "https://sia-vr.com/vrchat-world-230891",
         "firstSeenAt": "2026-10-31",
         "lastSeenAt": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "wrld_9533f4e3-9c2b-433a-93ea-93e9d607efb2",
+    "name": "魔法を描いて遊べる！PvE⁄PvPゲームワールド ⁄ Celestine Magical Colosseum – Game World",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-15",
+    "lastSeenAt": "2026-12-15",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260511",
+        "firstSeenAt": "2026-12-15",
+        "lastSeenAt": "2026-12-15"
       }
     ]
   },
@@ -4010,6 +4042,22 @@
         "ref": "https://sia-vr.com/vrchat-world-241117",
         "firstSeenAt": "2026-10-25",
         "lastSeenAt": "2026-10-28"
+      }
+    ]
+  },
+  {
+    "id": "wrld_dd0b8bab-eebd-4cdc-9b05-ee47749dd37d",
+    "name": "BeamSaberTest",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-15",
+    "lastSeenAt": "2026-12-15",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-230484",
+        "firstSeenAt": "2026-12-15",
+        "lastSeenAt": "2026-12-15"
       }
     ]
   },
