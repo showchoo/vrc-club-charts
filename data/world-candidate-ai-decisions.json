@@ -1667,5 +1667,30 @@
     "discoverySources": [
       "sia_vr_club"
     ]
+  },
+  {
+    "id": "wrld_aebb1bc8-dc91-4228-855a-4b77c5455f85",
+    "name": "脱出ゲーム「殺人アクアリウムからの脱出」",
+    "author": "rance0y",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "World name indicates an escape game",
+        "Description mentions escape puzzle and play time",
+        "Tags include escape, riddle, and game"
+      ],
+      "reasonJa": "このワールドは脱出ゲームを主目的としており、ナイトクラブやDJイベント用の施設ではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-15T03:48:30.029368+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
   }
 ]
