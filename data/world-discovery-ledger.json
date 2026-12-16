@@ -3636,6 +3636,22 @@
     ]
   },
   {
+    "id": "wrld_bd8feb85-f741-4296-8688-57d84499648c",
+    "name": "大図書館 Grand Library",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-16",
+    "lastSeenAt": "2026-12-16",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260506",
+        "firstSeenAt": "2026-12-16",
+        "lastSeenAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "wrld_bf8a1bc1-1cd9-4610-a386-60a751045e61",
     "name": "VRPDanceStudio - Tint",
     "authorHint": "ふぁゔ／Favnir",

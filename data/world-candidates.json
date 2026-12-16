@@ -112,6 +112,22 @@
     "lastSeenAt": "2026-12-16"
   },
   {
+    "id": "wrld_bd8feb85-f741-4296-8688-57d84499648c",
+    "name": "大図書館 Grand Library",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260506",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2026-12-16",
+    "lastSeenAt": "2026-12-16"
+  },
+  {
     "id": "wrld_1f41b5e1-40cb-4806-b324-30f58f93499c",
     "name": "日本航空123便",
     "authorHint": "",
