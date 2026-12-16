@@ -1692,5 +1692,78 @@
     "discoverySources": [
       "sia_vr_club"
     ]
+  },
+  {
+    "id": "wrld_dd0b8bab-eebd-4cdc-9b05-ee47749dd37d",
+    "name": "BeamSaberTest",
+    "author": "ngt5479",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "World name indicates a beam saber test",
+        "Description mentions a gimmick for cutting objects with a glowing sword",
+        "Thumbnail shows an avatar holding a light saber weapon"
+      ],
+      "reasonJa": "ビームサーベルのギミックテストを目的としたワールドであり、ナイトクラブやDJイベント用の施設ではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-16T00:31:09.388116+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_8c1a772a-d447-4ecf-8dbc-3ad7e959a79b",
+    "name": "雪燈りの聖夜",
+    "author": "ここなす",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "Description mentions peaceful and heartwarming time, gift exchange, and snowball fights",
+        "Tags include christmas, chill, winter, and hangout"
+      ],
+      "reasonJa": "クリスマスや雪合戦、プレゼント交換を楽しめる冬をテーマにしたくつろぎ用のワールドであり、クラブやレイブスペースではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-16T00:31:10.961659+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_9533f4e3-9c2b-433a-93ea-93e9d607efb2",
+    "name": "魔法を描いて遊べる！PvE⁄PvPゲームワールド ⁄ Celestine Magical Colosseum - Game World",
+    "author": "circle___",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "ワールド名や説明文にPvEやPvPのゲーム要素が明記されている",
+        "杖で魔法を描いて戦うコロシアム形式のゲームワールドである"
+      ],
+      "reasonJa": "このワールドは魔法を使って戦うPvE/PvPのゲームワールドであり、クラブやレイブスペースではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-16T00:31:12.644970+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
   }
 ]
