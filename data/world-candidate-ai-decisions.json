@@ -1765,5 +1765,105 @@
     "discoverySources": [
       "sia_vr_club"
     ]
+  },
+  {
+    "id": "wrld_de97beb5-747b-46ea-9d2a-2dd205c0964c",
+    "name": "Grand Noël ～星降る聖夜のリゾート～",
+    "author": "ゆりぴ～（yuripi）",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "説明文にクリスマスホテルやリゾートとしての機能が記載されている",
+        "トナカイのソリや雪合戦、美術館、プールなどのアクティビティがある",
+        "タグにchristmas、illumination、game、cafe、chillが含まれている"
+      ],
+      "reasonJa": "クリスマスをテーマにしたリゾートホテルであり、ナイトクラブやDJイベント用スペースではないため。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-16T12:32:22.923262+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_9d017bed-f454-449c-9fb0-a7170e5fcdd3",
+    "name": "JU-ON Chronicles - The Investigation",
+    "author": "Officialsayon",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "World description mentions horror adventure",
+        "Tags include content_horror and author_tag_game",
+        "Thumbnail indicates a horror investigation theme"
+      ],
+      "reasonJa": "ホラーアドベンチャーゲームを目的としたワールドであり、クラブやレイブスペースではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-16T12:32:25.208090+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_d43a1590-95ac-4428-aca8-54b8a2f429bf",
+    "name": "Santa Was Here",
+    "author": "Ectique",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "Description mentions a Christmas-themed house with an advent calendar at the North Pole",
+        "Tags include chill, cozy, sleep, and christmas",
+        "Thumbnail shows a cozy indoor festive room with a fireplace and Christmas tree"
+      ],
+      "reasonJa": "北極のサンタクロースの家をテーマにしたくつろぎ向けのワールドであり、ナイトクラブやDJイベント用の施設ではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-16T12:32:28.616170+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_1f41b5e1-40cb-4806-b324-30f58f93499c",
+    "name": "日本航空123便",
+    "author": "ひいらぎVR部",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "ワールドの説明文に日本航空123便の墜落事故の再現シミュレーションと明記されている",
+        "タグにairplaneやsimulation、historyが含まれている",
+        "サムネイルに航空機と事故に関する日時や場所が記載されている"
+      ],
+      "reasonJa": "日本航空123便の墜落事故を再現した歴史・シミュレーションワールドであり、ナイトクラブやダンスイベントの会場ではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-16T12:32:32.462029+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
   }
 ]
