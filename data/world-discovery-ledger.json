@@ -608,6 +608,22 @@
     ]
   },
   {
+    "id": "wrld_1f41b5e1-40cb-4806-b324-30f58f93499c",
+    "name": "日本航空123便",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-16",
+    "lastSeenAt": "2026-12-16",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260596",
+        "firstSeenAt": "2026-12-16",
+        "lastSeenAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "wrld_1f826277-a33a-4cb9-b933-8cfc188ed97d",
     "name": "SOULS_live",
     "authorHint": "beesha",
@@ -2950,6 +2966,22 @@
     ]
   },
   {
+    "id": "wrld_9d017bed-f454-449c-9fb0-a7170e5fcdd3",
+    "name": "JU-ON Chronicles – The Investigation",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-16",
+    "lastSeenAt": "2026-12-16",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260687",
+        "firstSeenAt": "2026-12-16",
+        "lastSeenAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "wrld_9d0f0e14-f5cb-44ac-9022-86b701fa353e",
     "name": "Club Cybercore",
     "authorHint": "Βigby",
@@ -3926,6 +3958,22 @@
     ]
   },
   {
+    "id": "wrld_d43a1590-95ac-4428-aca8-54b8a2f429bf",
+    "name": "Santa Was Here",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-16",
+    "lastSeenAt": "2026-12-16",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260519",
+        "firstSeenAt": "2026-12-16",
+        "lastSeenAt": "2026-12-16"
+      }
+    ]
+  },
+  {
     "id": "wrld_d4e02d69-2d17-4972-9c7a-712b076039be",
     "name": "DJ Nightclub",
     "authorHint": "Rainbowlex",
@@ -4057,6 +4105,22 @@
         "source": "sia_vr_club",
         "ref": "https://sia-vr.com/vrchat-world-230484",
         "firstSeenAt": "2026-12-15",
+        "lastSeenAt": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "wrld_de97beb5-747b-46ea-9d2a-2dd205c0964c",
+    "name": "Grand Noël ～星降る聖夜のリゾート～",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-16",
+    "lastSeenAt": "2026-12-16",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260575",
+        "firstSeenAt": "2026-12-16",
         "lastSeenAt": "2026-12-16"
       }
     ]
