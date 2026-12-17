@@ -908,6 +908,22 @@
     ]
   },
   {
+    "id": "wrld_2dfd7562-8127-4091-856b-f34a2947b22b",
+    "name": "【公式】仮想空間＜ツクヨミ＞【超かぐや姫！】",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-17",
+    "lastSeenAt": "2026-12-17",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260750",
+        "firstSeenAt": "2026-12-17",
+        "lastSeenAt": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "wrld_2e4d3fe6-3255-4e53-9905-6089bf141358",
     "name": "Night Club ナイトクラブ",
     "authorHint": "Purabe（プラベ）",
@@ -2182,6 +2198,22 @@
         "ref": "https://sia-vr.com/vrchat-world-260491",
         "firstSeenAt": "2026-11-29",
         "lastSeenAt": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "wrld_73423c54-4018-4ef6-9cb0-0ceca9869b32",
+    "name": "Switch-Rush – OpenBeta［Desktop ⁄ VR］",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-17",
+    "lastSeenAt": "2026-12-17",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260569",
+        "firstSeenAt": "2026-12-17",
+        "lastSeenAt": "2026-12-17"
       }
     ]
   },
@@ -4271,6 +4303,22 @@
         "source": "catalog",
         "ref": "data/worlds.json",
         "firstSeenAt": "2026-10-06",
+        "lastSeenAt": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "wrld_ea240fc1-bec8-4604-a6b8-089edc94598b",
+    "name": "水没都市 -submerged city- Animation world",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-17",
+    "lastSeenAt": "2026-12-17",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260648",
+        "firstSeenAt": "2026-12-17",
         "lastSeenAt": "2026-12-17"
       }
     ]
