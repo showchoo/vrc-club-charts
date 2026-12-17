@@ -1865,5 +1865,31 @@
     "discoverySources": [
       "sia_vr_club"
     ]
+  },
+  {
+    "id": "wrld_bd8feb85-f741-4296-8688-57d84499648c",
+    "name": "大図書館 Grand Library",
+    "author": "noatti-sama",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "World name and description explicitly state it is a library",
+        "Description mentions reading books from public-domain collections in a quiet space",
+        "Tags include library, books, reading, and chill",
+        "Thumbnail shows a large multi-story library interior with bookshelves"
+      ],
+      "reasonJa": "このワールドは静かに読書をするための大図書館であり、ナイトクラブやDJイベントの会場ではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-17T02:32:19.434248+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
   }
 ]
