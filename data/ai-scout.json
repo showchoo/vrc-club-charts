@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T08:55:39+00:00",
+  "updatedAt": "2026-12-17T00:55:28+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
   "summary": {
-    "totalCandidates": 210,
+    "totalCandidates": 211,
     "assessed": 24,
-    "newAssessments": 3,
-    "pending": 183
+    "newAssessments": 2,
+    "pending": 185
   },
   "scored": [
     {
@@ -599,6 +599,17 @@
       "url": "https://vrcmap.com/world/wrld_9d017bed-f454-449c-9fb0-a7170e5fcdd3"
     },
     {
+      "id": "wrld_1910ed89-05b9-44e7-b127-9a69b8b976be",
+      "name": "Neptune Night Club",
+      "author": "Plutto2Times",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK",
+        "STAGE"
+      ],
+      "url": "worlds/wrld_1910ed89-05b9-44e7-b127-9a69b8b976be.html"
+    },
+    {
       "id": "wrld_856c161d-b995-4349-8a72-d10ad498300a",
       "name": "Oh's Party Ballroom",
       "author": "emymin",
@@ -616,6 +627,14 @@
       "sourceType": "discovery",
       "signals": [],
       "url": "https://vrcmap.com/world/wrld_d43a1590-95ac-4428-aca8-54b8a2f429bf"
+    },
+    {
+      "id": "wrld_bd8feb85-f741-4296-8688-57d84499648c",
+      "name": "大図書館 Grand Library",
+      "author": "Unknown",
+      "sourceType": "discovery",
+      "signals": [],
+      "url": "https://vrcmap.com/world/wrld_bd8feb85-f741-4296-8688-57d84499648c"
     },
     {
       "id": "wrld_1f41b5e1-40cb-4806-b324-30f58f93499c",
@@ -740,44 +759,24 @@
       "url": "worlds/wrld_93b579a8-2e50-40a1-96c2-42aadf03d19f.html"
     },
     {
-      "id": "wrld_53631603-d238-43f5-bb72-c71b63d16c50",
-      "name": "LIQUID ˸ LAB",
-      "author": "Italiandogs",
+      "id": "wrld_b0f29164-495d-443b-869d-afc6bc99e3f2",
+      "name": "Girl's night",
+      "author": "Ame୨୧",
       "sourceType": "catalog",
       "signals": [
         "AUDIOLINK"
       ],
-      "url": "worlds/wrld_53631603-d238-43f5-bb72-c71b63d16c50.html"
+      "url": "worlds/wrld_b0f29164-495d-443b-869d-afc6bc99e3f2.html"
     },
     {
-      "id": "wrld_5ba82632-3195-4358-b8f7-e0e63983abb6",
-      "name": "LOST COLONY RAVE V2.5",
-      "author": "booploops",
+      "id": "wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89",
+      "name": "Lights Out Night Club",
+      "author": "Lights Out Host",
       "sourceType": "catalog",
       "signals": [
         "AUDIOLINK"
       ],
-      "url": "worlds/wrld_5ba82632-3195-4358-b8f7-e0e63983abb6.html"
-    },
-    {
-      "id": "wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682",
-      "name": "Neon Catnip - Customizable DJ Venue",
-      "author": "DJ Megu",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682.html"
-    },
-    {
-      "id": "wrld_3dddfdf9-08dd-48c1-8045-2933d48932ab",
-      "name": "Shatoo's Dance Stage",
-      "author": "Shatoo",
-      "sourceType": "catalog",
-      "signals": [
-        "STAGE"
-      ],
-      "url": "worlds/wrld_3dddfdf9-08dd-48c1-8045-2933d48932ab.html"
+      "url": "worlds/wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89.html"
     }
   ],
   "attempts": {
@@ -866,7 +865,7 @@
       "status": "assessed"
     },
     "wrld_53631603-d238-43f5-bb72-c71b63d16c50": {
-      "checkedAt": "2026-12-09T04:06:28+00:00",
+      "checkedAt": "2026-12-17T00:55:20+00:00",
       "status": "assessed"
     },
     "wrld_5ba82632-3195-4358-b8f7-e0e63983abb6": {
@@ -898,15 +897,15 @@
       "status": "assessed"
     },
     "wrld_7ba19072-cf2e-4fbb-b18e-644666e4a19d": {
-      "checkedAt": "2026-12-11T09:42:30+00:00",
-      "status": "provider-unavailable"
+      "checkedAt": "2026-12-17T00:55:24+00:00",
+      "status": "assessed"
     },
     "wrld_3b6d25b1-8dfd-4e92-b66b-a67075953cf8": {
-      "checkedAt": "2026-12-01T08:57:13+00:00",
+      "checkedAt": "2026-12-17T00:55:25+00:00",
       "status": "insufficient-image"
     },
     "wrld_aa51adba-1554-4d53-b9a5-fa1501ed32d2": {
-      "checkedAt": "2026-12-07T01:11:38+00:00",
+      "checkedAt": "2026-12-17T00:55:28+00:00",
       "status": "insufficient-image"
     },
     "wrld_1c01d4a5-521a-47bd-9172-f36a8c712384": {
