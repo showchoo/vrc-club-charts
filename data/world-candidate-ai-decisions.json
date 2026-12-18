@@ -1891,5 +1891,67 @@
     "discoverySources": [
       "sia_vr_club"
     ]
+  },
+  {
+    "id": "wrld_73423c54-4018-4ef6-9cb0-0ceca9869b32",
+    "name": "Switch-Rush - OpenBeta v0․1․1［Desktop ⁄ VR］",
+    "author": "nindows",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "Description states it is a real-time action game world",
+        "Tags include game, pvp, and pve",
+        "Gameplay involves weapon skill combinations and combat"
+      ],
+      "reasonJa": "このワールドはアクションゲームとして設計されており、戦闘やカード選択要素がメインであるためクラブではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-18T01:32:28.165458+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_2dfd7562-8127-4091-856b-f34a2947b22b",
+    "name": "【公式】仮想空間＜ツクヨミ＞【超かぐや姫！】",
+    "author": "ツクヨミ感謝祭実行委員会",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 0.95,
+      "evidence": [
+        "映画『超かぐや姫！』の公式再現ワールド",
+        "チュートリアルエリアや休憩スポットが中心",
+        "オンラインライブ開催地としての側面はあるが常設のクラブではない"
+      ],
+      "reasonJa": "映画の公式再現ワールドであり、チュートリアルや休憩スポット、展示エリアがメインで常設のクラブやレイブスペースではないため。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-18T01:32:30.392297+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_ea240fc1-bec8-4604-a6b8-089edc94598b",
+    "name": "水没都市 -submerged city- Animation world",
+    "author": "りくちゃんなんだよね",
+    "status": "classification_unavailable",
+    "classification": {},
+    "note": "Gemini classification temporarily unavailable: HTTPError",
+    "reviewedAt": "2026-12-18T01:32:32.261168+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1"
   }
 ]
