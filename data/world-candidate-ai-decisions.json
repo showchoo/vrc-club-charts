@@ -1946,12 +1946,25 @@
     "id": "wrld_ea240fc1-bec8-4604-a6b8-089edc94598b",
     "name": "水没都市 -submerged city- Animation world",
     "author": "りくちゃんなんだよね",
-    "status": "classification_unavailable",
-    "classification": {},
-    "note": "Gemini classification temporarily unavailable: HTTPError",
-    "reviewedAt": "2026-12-18T01:32:32.261168+00:00",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 0.95,
+      "evidence": [
+        "World name indicates an animation and VRMV world",
+        "Description mentions VRMV and particle live performance",
+        "Tags include particle live, MV, and animation"
+      ],
+      "reasonJa": "このワールドはアニメーションやVRMV、パーティクルライブを鑑賞するためのものであり、クラブやレイヴ会場ではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-18T08:27:39.532208+00:00",
     "policyRevision": "dj-tag-auto-admission-20261105-v1",
     "source": "auto-discovery",
-    "classifierRevision": "dj-tag-auto-admission-20261105-v1"
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
   }
 ]
