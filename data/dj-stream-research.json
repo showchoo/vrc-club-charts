@@ -1,6 +1,6 @@
 {
   "methodVersion": "gemini-grounded-search-v1",
-  "updatedAt": "2026-12-18T22:58:23+00:00",
+  "updatedAt": "2026-12-19T22:27:08+00:00",
   "worlds": [
     {
       "id": "wrld_cb038e55-713b-4aa7-a1d2-d4f37a403c92",
@@ -123,7 +123,7 @@
       "id": "wrld_e3e774ac-95e1-42a3-8e38-5a7317acd043",
       "name": "Brick House Night Club",
       "author": "BadKarma8489",
-      "checkedAt": "2026-11-04T16:40:15+00:00",
+      "checkedAt": "2026-12-19T22:27:07+00:00",
       "metadataStatus": "official_nonpublic",
       "method": "gemini-grounded-search-v1",
       "status": "non_public",
@@ -457,7 +457,7 @@
       "id": "wrld_654d9708-c6ad-4120-a8cc-52048fea24d7",
       "name": "NOIR X ECLIPSE",
       "author": "Dustyᵀᴹ",
-      "checkedAt": "2026-12-16T08:58:01+00:00",
+      "checkedAt": "2026-12-19T22:27:07+00:00",
       "metadataStatus": "unavailable",
       "method": "gemini-grounded-search-v1",
       "status": "research_unavailable",
@@ -470,7 +470,7 @@
       "id": "wrld_856c161d-b995-4349-8a72-d10ad498300a",
       "name": "Oh's Party Ballroom",
       "author": "emymin",
-      "checkedAt": "2026-12-16T08:58:01+00:00",
+      "checkedAt": "2026-12-19T22:27:07+00:00",
       "metadataStatus": "official_public",
       "method": "gemini-grounded-search-v1",
       "status": "research_unavailable",
@@ -496,7 +496,7 @@
       "id": "wrld_68a3f45f-869e-4cc0-a907-7a7adcbe181c",
       "name": "particle abyss 2.0",
       "author": "Cyberƴ",
-      "checkedAt": "2026-12-16T08:58:01+00:00",
+      "checkedAt": "2026-12-19T22:27:07+00:00",
       "metadataStatus": "official_public",
       "method": "gemini-grounded-search-v1",
       "status": "research_unavailable",
