@@ -3377,6 +3377,51 @@
       }
     },
     {
+      "id": "wrld_92ca3241-20fa-4805-9c17-41c475ce84be",
+      "name": "SON OF A BEACH",
+      "author": "Stariielle",
+      "genres": [
+        "MUSIC",
+        "DJ",
+        "EVENT",
+        "BEACH",
+        "QUEST"
+      ],
+      "officialTags": [],
+      "source": null,
+      "editorialStatus": "unreviewed",
+      "chartEligible": true,
+      "djStreamVerification": null,
+      "djStreamTested": false,
+      "djStreamOwnerConfirmed": false,
+      "ownerStreamConfirmation": null,
+      "publicationBasis": "dj-tag",
+      "releaseStatus": null,
+      "availabilityStatus": "available",
+      "thumbnail": null,
+      "capacity": null,
+      "recommendedCapacity": null,
+      "worldUpdatedAt": null,
+      "totals": {
+        "visits": null,
+        "favorites": null
+      },
+      "weekly": {
+        "visits": null,
+        "favorites": null
+      },
+      "scores": {
+        "trending": 0.0,
+        "craftsmanship": null,
+        "overall": null
+      },
+      "movement": {
+        "overall": null,
+        "trending": null,
+        "craftsmanship": null
+      }
+    },
+    {
       "id": "wrld_2d646ce9-253f-4f96-802b-a22824247d07",
       "name": "SONAR_Spillways",
       "author": "Llamahat",
