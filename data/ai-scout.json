@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:05:08+00:00",
+  "updatedAt": "2026-12-20T22:20:41+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
@@ -234,6 +234,30 @@
       "assessedAt": "2026-10-22T22:18:19+00:00"
     },
     {
+      "id": "wrld_856c161d-b995-4349-8a72-d10ad498300a",
+      "name": "Oh's Party Ballroom",
+      "author": "emymin",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK",
+        "STAGE"
+      ],
+      "url": "worlds/wrld_856c161d-b995-4349-8a72-d10ad498300a.html",
+      "visualPotential": 65,
+      "factors": {
+        "visual": 3,
+        "lighting": 3,
+        "spatial": 4,
+        "originality": 3
+      },
+      "reasonJa": "柱やバルコニーが配置された豪華なボールルームの空間構造が確認できます。",
+      "cautionsJa": "画像内に大きな文字やロゴが重ねられており、実際の細部の質感が隠れている可能性があります。",
+      "confidence": "low",
+      "method": "single-thumbnail-ai-image-assessment",
+      "model": "gemini-3.5-flash-lite",
+      "assessedAt": "2026-12-20T22:20:30+00:00"
+    },
+    {
       "id": "wrld_478cf915-abb0-457c-874c-15cb0859ef5e",
       "name": "_restroom",
       "author": "_buki",
@@ -364,6 +388,29 @@
       "method": "single-thumbnail-ai-image-assessment",
       "model": "gemini-3.5-flash-lite",
       "assessedAt": "2026-10-06T16:10:42+00:00"
+    },
+    {
+      "id": "wrld_ac0d4b09-01b9-4efa-84b6-99e6113f51fe",
+      "name": "Club Jinja",
+      "author": "はるみやにき",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_ac0d4b09-01b9-4efa-84b6-99e6113f51fe.html",
+      "visualPotential": 60,
+      "factors": {
+        "visual": 3,
+        "lighting": 2,
+        "spatial": 3,
+        "originality": 4
+      },
+      "reasonJa": "鳥居や灯籠が並ぶ神社風の空間にDJブースが配置され、和風とクラブ要素のユニークな組み合わせが確認できます。",
+      "cautionsJa": "サムネイル内のUIやテキストは編集されている可能性があり、実際のワールド内での見た目や照明の挙動は不明です。",
+      "confidence": "low",
+      "method": "single-thumbnail-ai-image-assessment",
+      "model": "gemini-3.5-flash-lite",
+      "assessedAt": "2026-12-20T22:20:38+00:00"
     },
     {
       "id": "wrld_e8fbbc7b-6196-478d-b5c9-8ef884b56f4a",
@@ -502,55 +549,21 @@
       "method": "single-thumbnail-ai-image-assessment",
       "model": "gemini-3.5-flash-lite",
       "assessedAt": "2026-10-18T21:30:20+00:00"
-    },
-    {
-      "id": "wrld_1c01d4a5-521a-47bd-9172-f36a8c712384",
-      "name": "Udder Rave",
-      "author": "MøøƁerriღ",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_1c01d4a5-521a-47bd-9172-f36a8c712384.html",
-      "visualPotential": 60,
-      "factors": {
-        "visual": 3,
-        "lighting": 3,
-        "spatial": 3,
-        "originality": 3
-      },
-      "reasonJa": "ネオンのレーザー演出や牛のモチーフが特徴的な、サイケデリックなクラブ空間が描かれています。",
-      "cautionsJa": "加工されたUIテキストやロゴが大きく重なっており、実際の空間レイアウトや素材の質感を正確に把握するのは困難です。",
-      "confidence": "low",
-      "method": "single-thumbnail-ai-image-assessment",
-      "model": "gemini-3.5-flash-lite",
-      "assessedAt": "2026-10-11T22:52:50+00:00"
-    },
-    {
-      "id": "wrld_2760e034-4ef5-49c8-bcb3-035734df721d",
-      "name": "カラクリクラブ․2",
-      "author": "COMA․",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_2760e034-4ef5-49c8-bcb3-035734df721d.html",
-      "visualPotential": 60,
-      "factors": {
-        "visual": 3,
-        "lighting": 3,
-        "spatial": 3,
-        "originality": 3
-      },
-      "reasonJa": "暗い空間の中にネオン調の装飾やタイトルロゴ、特徴的なオブジェが配置されているのが確認できます。",
-      "cautionsJa": "サムネイル画像では全体のレイアウトやライティングの詳細な変化を完全に把握することはできません。",
-      "confidence": "low",
-      "method": "single-thumbnail-ai-image-assessment",
-      "model": "gemini-3.5-flash-lite",
-      "assessedAt": "2026-11-19T01:11:49+00:00"
     }
   ],
   "candidates": [
+    {
+      "id": "wrld_b2d9f284-3a77-4a8a-a58e-f8427f87ba79",
+      "name": "Club Orion",
+      "author": "AcChosen",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK",
+        "LIGHTING",
+        "STAGE"
+      ],
+      "url": "worlds/wrld_b2d9f284-3a77-4a8a-a58e-f8427f87ba79.html"
+    },
     {
       "id": "wrld_dd0b8bab-eebd-4cdc-9b05-ee47749dd37d",
       "name": "BeamSaberTest",
@@ -596,17 +609,6 @@
         "STAGE"
       ],
       "url": "worlds/wrld_1910ed89-05b9-44e7-b127-9a69b8b976be.html"
-    },
-    {
-      "id": "wrld_856c161d-b995-4349-8a72-d10ad498300a",
-      "name": "Oh's Party Ballroom",
-      "author": "emymin",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK",
-        "STAGE"
-      ],
-      "url": "worlds/wrld_856c161d-b995-4349-8a72-d10ad498300a.html"
     },
     {
       "id": "wrld_d43a1590-95ac-4428-aca8-54b8a2f429bf",
@@ -691,6 +693,16 @@
       "url": "worlds/wrld_720dce63-a9a7-4f95-af91-3ab9ad7801a9.html"
     },
     {
+      "id": "wrld_099295a5-d221-4128-8f01-55cd81d71839",
+      "name": "Audiolinkバチバチワールド",
+      "author": "しゃちょー",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_099295a5-d221-4128-8f01-55cd81d71839.html"
+    },
+    {
       "id": "wrld_950a1c35-8d2e-4c44-8fa4-239b989ac4c6",
       "name": "Cafe＆Club CYBERIA",
       "author": "PhysisKITE",
@@ -701,24 +713,14 @@
       "url": "worlds/wrld_950a1c35-8d2e-4c44-8fa4-239b989ac4c6.html"
     },
     {
-      "id": "wrld_ac0d4b09-01b9-4efa-84b6-99e6113f51fe",
-      "name": "Club Jinja",
-      "author": "はるみやにき",
+      "id": "wrld_9d0f0e14-f5cb-44ac-9022-86b701fa353e",
+      "name": "Club Cybercore",
+      "author": "Βigby",
       "sourceType": "catalog",
       "signals": [
-        "AUDIOLINK"
+        "CYBER"
       ],
-      "url": "worlds/wrld_ac0d4b09-01b9-4efa-84b6-99e6113f51fe.html"
-    },
-    {
-      "id": "wrld_40989115-5a3f-41ef-afbc-50e5ac9c4462",
-      "name": "Club Rayne",
-      "author": "Candy Rayne",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_40989115-5a3f-41ef-afbc-50e5ac9c4462.html"
+      "url": "worlds/wrld_9d0f0e14-f5cb-44ac-9022-86b701fa353e.html"
     },
     {
       "id": "wrld_99056035-58bd-4ad7-8edd-e90360312490",
@@ -789,7 +791,7 @@
       "status": "assessed"
     },
     "wrld_856c161d-b995-4349-8a72-d10ad498300a": {
-      "checkedAt": "2026-12-13T07:57:38+00:00",
+      "checkedAt": "2026-12-20T22:20:30+00:00",
       "status": "assessed"
     },
     "wrld_cb038e55-713b-4aa7-a1d2-d4f37a403c92": {
@@ -821,7 +823,7 @@
       "status": "assessed"
     },
     "wrld_ac0d4b09-01b9-4efa-84b6-99e6113f51fe": {
-      "checkedAt": "2026-12-13T07:57:42+00:00",
+      "checkedAt": "2026-12-20T22:20:38+00:00",
       "status": "assessed"
     },
     "wrld_e8fbbc7b-6196-478d-b5c9-8ef884b56f4a": {
@@ -829,7 +831,7 @@
       "status": "assessed"
     },
     "wrld_40989115-5a3f-41ef-afbc-50e5ac9c4462": {
-      "checkedAt": "2026-12-13T07:57:45+00:00",
+      "checkedAt": "2026-12-20T22:20:41+00:00",
       "status": "assessed"
     },
     "wrld_99056035-58bd-4ad7-8edd-e90360312490": {
@@ -973,7 +975,7 @@
       "status": "assessed"
     },
     "wrld_950a1c35-8d2e-4c44-8fa4-239b989ac4c6": {
-      "checkedAt": "2026-12-13T07:57:40+00:00",
+      "checkedAt": "2026-12-20T22:20:32+00:00",
       "status": "insufficient-image"
     },
     "wrld_0a2ce717-688c-4bcd-857f-37491f6dc808": {
