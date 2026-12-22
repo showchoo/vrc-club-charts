@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:22:43+00:00",
+  "updatedAt": "2026-12-22T23:48:51+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
@@ -190,6 +190,27 @@
       "assessedAt": "2026-10-11T22:52:52+00:00"
     },
     {
+      "id": "wrld_953570c1-565f-464d-bf22-cfaea7a8b5f1",
+      "name": "A․venue Pub",
+      "author": "Reava_レイ",
+      "sourceType": "catalog",
+      "signals": [],
+      "url": "worlds/wrld_953570c1-565f-464d-bf22-cfaea7a8b5f1.html",
+      "visualPotential": 65,
+      "factors": {
+        "visual": 4,
+        "lighting": 3,
+        "spatial": 4,
+        "originality": 2
+      },
+      "reasonJa": "木目を基調としたカウンター席やビリヤード台が配置され、落ち着いたパブの雰囲気が視覚的に表現されています。",
+      "cautionsJa": "サムネイル画像にはタイトルロゴや作者名が合成されており、実際のワールド内での見た目や質感が異なる可能性があります。",
+      "confidence": "low",
+      "method": "single-thumbnail-ai-image-assessment",
+      "model": "gemini-3.5-flash-lite",
+      "assessedAt": "2026-12-22T23:48:46+00:00"
+    },
+    {
       "id": "wrld_a8af4fce-2648-4740-a0f0-5960bdffd3c6",
       "name": "Club Catnip - V1.222",
       "author": "TGCFabian",
@@ -323,6 +344,27 @@
       "method": "single-thumbnail-ai-image-assessment",
       "model": "gemini-3.5-flash-lite",
       "assessedAt": "2026-10-06T16:09:44+00:00"
+    },
+    {
+      "id": "wrld_0a2ce717-688c-4bcd-857f-37491f6dc808",
+      "name": "BLANK SPACE",
+      "author": "ChaikaRaven",
+      "sourceType": "catalog",
+      "signals": [],
+      "url": "worlds/wrld_0a2ce717-688c-4bcd-857f-37491f6dc808.html",
+      "visualPotential": 60,
+      "factors": {
+        "visual": 3,
+        "lighting": 3,
+        "spatial": 3,
+        "originality": 3
+      },
+      "reasonJa": "赤みがかった空間に発光するパネルやDJ台のような設備が配置され、退廃的な雰囲気が表現されています。",
+      "cautionsJa": "サムネイル画像に大きくロゴが重なっており、実際の空間の細部や奥行きは確認しづらいです。",
+      "confidence": "low",
+      "method": "single-thumbnail-ai-image-assessment",
+      "model": "gemini-3.5-flash-lite",
+      "assessedAt": "2026-12-22T23:48:51+00:00"
     },
     {
       "id": "wrld_06096e87-50c0-4fcd-b8ad-c7ed3aed96aa",
@@ -503,52 +545,6 @@
       "method": "single-thumbnail-ai-image-assessment",
       "model": "gemini-3.5-flash-lite",
       "assessedAt": "2026-10-08T23:45:29+00:00"
-    },
-    {
-      "id": "wrld_c292785c-0700-449a-9963-2dd97dc3fa83",
-      "name": "PLASMA Reactive Club",
-      "author": "TheCocasio",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_c292785c-0700-449a-9963-2dd97dc3fa83.html",
-      "visualPotential": 60,
-      "factors": {
-        "visual": 3,
-        "lighting": 3,
-        "spatial": 3,
-        "originality": 3
-      },
-      "reasonJa": "中央の光源から放射状に伸びる光の演出や円形のトラス構造が俯瞰で確認できます。",
-      "cautionsJa": "静止画であるため実際の空間の広がりやインタラクティブな演出の動作は不明です。",
-      "confidence": "low",
-      "method": "single-thumbnail-ai-image-assessment",
-      "model": "gemini-3.5-flash-lite",
-      "assessedAt": "2026-10-09T23:15:12+00:00"
-    },
-    {
-      "id": "wrld_715a8c61-6558-4818-a938-50bbd5bced1b",
-      "name": "STRATA",
-      "author": "兎野しゃの／syano",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_715a8c61-6558-4818-a938-50bbd5bced1b.html",
-      "visualPotential": 60,
-      "factors": {
-        "visual": 3,
-        "lighting": 3,
-        "spatial": 3,
-        "originality": 3
-      },
-      "reasonJa": "DJブースやトラス構造の照明が描かれており、クラブらしい空間が表現されています。",
-      "cautionsJa": "サムネイル画像であるため、実際のワールドの質感やインタラクティブな要素は不明です。",
-      "confidence": "low",
-      "method": "single-thumbnail-ai-image-assessment",
-      "model": "gemini-3.5-flash-lite",
-      "assessedAt": "2026-10-18T21:30:20+00:00"
     }
   ],
   "candidates": [
@@ -733,6 +729,26 @@
       "url": "worlds/wrld_40989115-5a3f-41ef-afbc-50e5ac9c4462.html"
     },
     {
+      "id": "wrld_99056035-58bd-4ad7-8edd-e90360312490",
+      "name": "Consilium",
+      "author": "Tsuβaki",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_99056035-58bd-4ad7-8edd-e90360312490.html"
+    },
+    {
+      "id": "wrld_cadc17a9-1c49-4c8c-b8dd-40e648794e80",
+      "name": "DanceStage",
+      "author": "Asaka․",
+      "sourceType": "catalog",
+      "signals": [
+        "STAGE"
+      ],
+      "url": "worlds/wrld_cadc17a9-1c49-4c8c-b8dd-40e648794e80.html"
+    },
+    {
       "id": "wrld_93b579a8-2e50-40a1-96c2-42aadf03d19f",
       "name": "Decibel Vault VR Event Center",
       "author": "SoundInVolumes",
@@ -751,26 +767,6 @@
         "AUDIOLINK"
       ],
       "url": "worlds/wrld_b0f29164-495d-443b-869d-afc6bc99e3f2.html"
-    },
-    {
-      "id": "wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89",
-      "name": "Lights Out Night Club",
-      "author": "Lights Out Host",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89.html"
-    },
-    {
-      "id": "wrld_53631603-d238-43f5-bb72-c71b63d16c50",
-      "name": "LIQUID ˸ LAB",
-      "author": "Italiandogs",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_53631603-d238-43f5-bb72-c71b63d16c50.html"
     }
   ],
   "attempts": {
@@ -919,11 +915,11 @@
       "status": "assessed"
     },
     "wrld_252e3107-9ae4-4513-a17a-321909162e21": {
-      "checkedAt": "2026-11-26T02:11:52+00:00",
+      "checkedAt": "2026-12-22T23:48:42+00:00",
       "status": "assessed"
     },
     "wrld_3a77fd61-5571-4dae-9700-b9f5d4792cdc": {
-      "checkedAt": "2026-10-27T22:56:40+00:00",
+      "checkedAt": "2026-12-22T23:48:46+00:00",
       "status": "thumbnail-unavailable"
     },
     "wrld_06096e87-50c0-4fcd-b8ad-c7ed3aed96aa": {
@@ -979,7 +975,7 @@
       "status": "insufficient-image"
     },
     "wrld_0a2ce717-688c-4bcd-857f-37491f6dc808": {
-      "checkedAt": "2026-10-26T23:07:03+00:00",
+      "checkedAt": "2026-12-22T23:48:51+00:00",
       "status": "assessed"
     },
     "wrld_9d0f0e14-f5cb-44ac-9022-86b701fa353e": {
@@ -1016,6 +1012,10 @@
     },
     "wrld_62bc3ff0-2e97-4257-8256-304636d3773e": {
       "checkedAt": "2026-11-26T02:11:58+00:00",
+      "status": "assessed"
+    },
+    "wrld_953570c1-565f-464d-bf22-cfaea7a8b5f1": {
+      "checkedAt": "2026-12-22T23:48:46+00:00",
       "status": "assessed"
     }
   }
