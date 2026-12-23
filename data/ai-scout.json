@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:48:51+00:00",
+  "updatedAt": "2026-12-23T23:43:01+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
@@ -596,17 +596,6 @@
       "url": "https://vrcmap.com/world/wrld_9d017bed-f454-449c-9fb0-a7170e5fcdd3"
     },
     {
-      "id": "wrld_1910ed89-05b9-44e7-b127-9a69b8b976be",
-      "name": "Neptune Night Club",
-      "author": "Plutto2Times",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK",
-        "STAGE"
-      ],
-      "url": "worlds/wrld_1910ed89-05b9-44e7-b127-9a69b8b976be.html"
-    },
-    {
       "id": "wrld_d43a1590-95ac-4428-aca8-54b8a2f429bf",
       "name": "Santa Was Here",
       "author": "Unknown",
@@ -759,14 +748,24 @@
       "url": "worlds/wrld_93b579a8-2e50-40a1-96c2-42aadf03d19f.html"
     },
     {
-      "id": "wrld_b0f29164-495d-443b-869d-afc6bc99e3f2",
-      "name": "Girl's night",
-      "author": "Ame୨୧",
+      "id": "wrld_53631603-d238-43f5-bb72-c71b63d16c50",
+      "name": "LIQUID ˸ LAB",
+      "author": "Italiandogs",
       "sourceType": "catalog",
       "signals": [
         "AUDIOLINK"
       ],
-      "url": "worlds/wrld_b0f29164-495d-443b-869d-afc6bc99e3f2.html"
+      "url": "worlds/wrld_53631603-d238-43f5-bb72-c71b63d16c50.html"
+    },
+    {
+      "id": "wrld_5ba82632-3195-4358-b8f7-e0e63983abb6",
+      "name": "LOST COLONY RAVE V2.5",
+      "author": "booploops",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_5ba82632-3195-4358-b8f7-e0e63983abb6.html"
     }
   ],
   "attempts": {
@@ -783,7 +782,7 @@
       "status": "assessed"
     },
     "wrld_1910ed89-05b9-44e7-b127-9a69b8b976be": {
-      "checkedAt": "2026-12-16T08:55:29+00:00",
+      "checkedAt": "2026-12-23T23:42:56+00:00",
       "status": "assessed"
     },
     "wrld_856c161d-b995-4349-8a72-d10ad498300a": {
@@ -835,11 +834,11 @@
       "status": "assessed"
     },
     "wrld_93b579a8-2e50-40a1-96c2-42aadf03d19f": {
-      "checkedAt": "2026-12-16T08:55:34+00:00",
+      "checkedAt": "2026-12-23T23:42:58+00:00",
       "status": "insufficient-image"
     },
     "wrld_b0f29164-495d-443b-869d-afc6bc99e3f2": {
-      "checkedAt": "2026-12-16T08:55:36+00:00",
+      "checkedAt": "2026-12-23T23:43:00+00:00",
       "status": "assessed"
     },
     "wrld_d0cf5a00-cf53-4188-8bc1-a36fb9f6e9a6": {
@@ -851,7 +850,7 @@
       "status": "assessed"
     },
     "wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89": {
-      "checkedAt": "2026-12-16T08:55:39+00:00",
+      "checkedAt": "2026-12-23T23:43:01+00:00",
       "status": "assessed"
     },
     "wrld_53631603-d238-43f5-bb72-c71b63d16c50": {
