@@ -1,9 +1,9 @@
 {
   "updatedAt": "2026-12-25",
   "registeredWorlds": 202,
-  "pendingCandidates": 12,
+  "pendingCandidates": 0,
   "totalTrackedWorlds": 276,
-  "historicalOnly": 62,
+  "historicalOnly": 74,
   "bySource": {
     "catalog": 202,
     "directory-seed": 2,
@@ -16,51 +16,51 @@
   },
   "sourceHealth": {
     "vrcmap_music": {
-      "lastAttemptAt": "2026-12-24",
+      "lastAttemptAt": "2026-12-25",
       "status": "unavailable",
       "errorType": "RuntimeError"
     },
     "vrcmap_new": {
-      "lastAttemptAt": "2026-12-24",
+      "lastAttemptAt": "2026-12-25",
       "status": "unavailable",
       "errorType": "RuntimeError"
     },
     "vrcmap_cafe": {
-      "lastAttemptAt": "2026-12-24",
+      "lastAttemptAt": "2026-12-25",
       "status": "skipped_host_unreachable"
     },
     "vrcmap_japan": {
-      "lastAttemptAt": "2026-12-24",
+      "lastAttemptAt": "2026-12-25",
       "status": "skipped_host_unreachable"
     },
     "vrcmap_trending": {
-      "lastAttemptAt": "2026-12-24",
+      "lastAttemptAt": "2026-12-25",
       "status": "skipped_host_unreachable"
     },
     "vrcmap_chill": {
-      "lastAttemptAt": "2026-12-24",
+      "lastAttemptAt": "2026-12-25",
       "status": "skipped_host_unreachable"
     },
     "vrcw_directory": {
-      "lastAttemptAt": "2026-12-24",
+      "lastAttemptAt": "2026-12-25",
       "status": "disabled"
     },
     "vrchat_world_search": {
-      "lastAttemptAt": "2026-12-24",
+      "lastAttemptAt": "2026-12-25",
       "status": "unavailable"
     },
     "vrcmap_related": {
-      "lastAttemptAt": "2026-12-24",
+      "lastAttemptAt": "2026-12-25",
       "status": "skipped_host_unreachable",
       "seedsChecked": 0,
       "unregisteredLinks": 0
     },
     "sia_vr_club": {
-      "lastAttemptAt": "2026-12-24",
+      "lastAttemptAt": "2026-12-25",
       "status": "ok",
       "articlesChecked": 5,
       "leads": 5,
-      "articlesListed": 77,
+      "articlesListed": 78,
       "secondarySources": {
         "sia_vr_music": {
           "status": "ok",
@@ -75,10 +75,10 @@
       }
     },
     "vrcmap_detail_scan": {
-      "lastAttemptAt": "2026-12-24",
+      "lastAttemptAt": "2026-12-25",
       "selected": 0,
       "eligible_ids": 0,
-      "elapsedSeconds": 42.7
+      "elapsedSeconds": 43.7
     }
   },
   "disclaimer": "Observed public World IDs, not a census of every VRChat club."
