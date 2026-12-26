@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:25:45+00:00",
+  "updatedAt": "2026-12-26T22:46:30+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
@@ -795,8 +795,8 @@
   ],
   "attempts": {
     "wrld_b2d9f284-3a77-4a8a-a58e-f8427f87ba79": {
-      "checkedAt": "2026-12-19T22:05:02+00:00",
-      "status": "assessed"
+      "checkedAt": "2026-12-26T22:46:30+00:00",
+      "status": "provider-unavailable"
     },
     "wrld_95883f50-4838-4cea-9e80-3347c5caaf5e": {
       "checkedAt": "2026-12-19T22:05:04+00:00",
