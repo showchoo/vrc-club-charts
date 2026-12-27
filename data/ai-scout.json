@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T22:46:30+00:00",
+  "updatedAt": "2026-12-27T22:51:21+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
   "summary": {
     "totalCandidates": 202,
     "assessed": 24,
-    "newAssessments": 0,
-    "pending": 178
+    "newAssessments": 3,
+    "pending": 175
   },
   "scored": [
     {
@@ -549,18 +549,6 @@
   ],
   "candidates": [
     {
-      "id": "wrld_b2d9f284-3a77-4a8a-a58e-f8427f87ba79",
-      "name": "Club Orion",
-      "author": "AcChosen",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK",
-        "LIGHTING",
-        "STAGE"
-      ],
-      "url": "worlds/wrld_b2d9f284-3a77-4a8a-a58e-f8427f87ba79.html"
-    },
-    {
       "id": "wrld_95883f50-4838-4cea-9e80-3347c5caaf5e",
       "name": "Club Deviate",
       "author": "TOTC",
@@ -581,26 +569,6 @@
         "STAGE"
       ],
       "url": "worlds/wrld_1910ed89-05b9-44e7-b127-9a69b8b976be.html"
-    },
-    {
-      "id": "wrld_720dce63-a9a7-4f95-af91-3ab9ad7801a9",
-      "name": "AudioLink ClubSystem",
-      "author": "JJavierPV",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_720dce63-a9a7-4f95-af91-3ab9ad7801a9.html"
-    },
-    {
-      "id": "wrld_099295a5-d221-4128-8f01-55cd81d71839",
-      "name": "Audiolinkバチバチワールド",
-      "author": "しゃちょー",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_099295a5-d221-4128-8f01-55cd81d71839.html"
     },
     {
       "id": "wrld_950a1c35-8d2e-4c44-8fa4-239b989ac4c6",
@@ -791,15 +759,45 @@
         "IMMERSIVE"
       ],
       "url": "worlds/wrld_aa51adba-1554-4d53-b9a5-fa1501ed32d2.html"
+    },
+    {
+      "id": "wrld_1c01d4a5-521a-47bd-9172-f36a8c712384",
+      "name": "Udder Rave",
+      "author": "MøøƁerriღ",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_1c01d4a5-521a-47bd-9172-f36a8c712384.html"
+    },
+    {
+      "id": "wrld_0508f15f-869b-44d4-b538-1f6615fd5273",
+      "name": "アストロビーチ",
+      "author": "チョス_Thoth",
+      "sourceType": "catalog",
+      "signals": [
+        "STAGE"
+      ],
+      "url": "worlds/wrld_0508f15f-869b-44d4-b538-1f6615fd5273.html"
+    },
+    {
+      "id": "wrld_2760e034-4ef5-49c8-bcb3-035734df721d",
+      "name": "カラクリクラブ․2",
+      "author": "COMA․",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK"
+      ],
+      "url": "worlds/wrld_2760e034-4ef5-49c8-bcb3-035734df721d.html"
     }
   ],
   "attempts": {
     "wrld_b2d9f284-3a77-4a8a-a58e-f8427f87ba79": {
-      "checkedAt": "2026-12-26T22:46:30+00:00",
-      "status": "provider-unavailable"
+      "checkedAt": "2026-12-27T22:51:14+00:00",
+      "status": "assessed"
     },
     "wrld_95883f50-4838-4cea-9e80-3347c5caaf5e": {
-      "checkedAt": "2026-12-19T22:05:04+00:00",
+      "checkedAt": "2026-12-27T22:51:16+00:00",
       "status": "insufficient-image"
     },
     "wrld_492121dd-f7ea-46ab-aade-968e1a91899b": {
@@ -823,11 +821,11 @@
       "status": "assessed"
     },
     "wrld_720dce63-a9a7-4f95-af91-3ab9ad7801a9": {
-      "checkedAt": "2026-12-25T23:25:45+00:00",
-      "status": "provider-unavailable"
+      "checkedAt": "2026-12-27T22:51:18+00:00",
+      "status": "assessed"
     },
     "wrld_099295a5-d221-4128-8f01-55cd81d71839": {
-      "checkedAt": "2026-12-19T22:05:06+00:00",
+      "checkedAt": "2026-12-27T22:51:21+00:00",
       "status": "assessed"
     },
     "wrld_4f015255-390a-44cb-9e81-bd2021eb970a": {
