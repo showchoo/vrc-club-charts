@@ -80,7 +80,7 @@
       "lastAttemptAt": "2026-12-29",
       "status": "ok",
       "articlesChecked": 5,
-      "leads": 5,
+      "leads": 4,
       "articlesListed": 78,
       "secondarySources": {
         "sia_vr_music": {
@@ -99,15 +99,15 @@
       "lastAttemptAt": "2026-12-29",
       "selected": 0,
       "eligible_ids": 0,
-      "elapsedSeconds": 22.8
+      "elapsedSeconds": 42.6
     }
   },
   "vrcmapRelatedSeedIndex": 14,
-  "siaVrNextIndex": 29,
-  "vrcmapSourceNextIndex": 6,
+  "siaVrNextIndex": 34,
+  "vrcmapSourceNextIndex": 0,
   "siaVrSecondaryIndexes": {
-    "sia_vr_music": 33,
-    "sia_vr_bar": 32
+    "sia_vr_music": 35,
+    "sia_vr_bar": 34
   },
   "lastDiscoveryAttempt": "2026-12-29",
   "discoveryStatus": "ok"
