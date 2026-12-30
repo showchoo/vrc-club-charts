@@ -1966,5 +1966,30 @@
     "discoverySources": [
       "sia_vr_club"
     ]
+  },
+  {
+    "id": "wrld_2a121ee1-85b0-4fcf-b39c-76d24566d467",
+    "name": "十二月の灯り - December Glow",
+    "author": "Art_Vin",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "Description mentions a Christmas celebration area available on Christmas Day",
+        "Tags include christmas and street",
+        "Thumbnail shows a festive winter street scene with lights and a Christmas tree"
+      ],
+      "reasonJa": "クリスマスを記念した冬のストリートのワールドであり、ナイトクラブやレイブスペースではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2026-12-30T23:45:22.849080+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
   }
 ]
