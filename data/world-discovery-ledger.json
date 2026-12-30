@@ -838,6 +838,22 @@
     ]
   },
   {
+    "id": "wrld_2a121ee1-85b0-4fcf-b39c-76d24566d467",
+    "name": "十二月の灯り – December Glow",
+    "authorHint": "",
+    "firstSeenAt": "2026-12-30",
+    "lastSeenAt": "2026-12-30",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260902",
+        "firstSeenAt": "2026-12-30",
+        "lastSeenAt": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "wrld_2acdf41c-4714-427b-98d7-4fee07ac6439",
     "name": "Club Earthquake 〖Night pool〗",
     "authorHint": "ro_tta",

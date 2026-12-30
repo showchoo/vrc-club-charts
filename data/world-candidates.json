@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "wrld_2a121ee1-85b0-4fcf-b39c-76d24566d467",
+    "name": "十二月の灯り – December Glow",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260902",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2026-12-30",
+    "lastSeenAt": "2026-12-30"
+  }
+]
