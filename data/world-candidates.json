@@ -14,5 +14,37 @@
     ],
     "firstDiscoveredAt": "2026-12-30",
     "lastSeenAt": "2026-12-30"
+  },
+  {
+    "id": "wrld_f24c80bd-4741-449f-9ccb-a3711ee8e38a",
+    "name": "Pristine",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260848",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2026-12-31",
+    "lastSeenAt": "2026-12-31"
+  },
+  {
+    "id": "wrld_43a65efc-c5a2-4712-ab24-33287cae1b59",
+    "name": "宵灯町 -Yoiakari-",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260905",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2026-12-31",
+    "lastSeenAt": "2026-12-31"
   }
 ]
