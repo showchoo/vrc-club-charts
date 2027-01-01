@@ -1991,5 +1991,56 @@
     "discoverySources": [
       "sia_vr_club"
     ]
+  },
+  {
+    "id": "wrld_f24c80bd-4741-449f-9ccb-a3711ee8e38a",
+    "name": "Pristine",
+    "author": "-贾希-",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 0.9,
+      "evidence": [
+        "Description mentions 'Music and Photo'",
+        "Tags include 'author_tag_music', 'author_tag_photo', 'author_tag_rooftop', 'author_tag_city'",
+        "Thumbnail shows a futuristic city skyline and a lone figure, not a nightclub venue"
+      ],
+      "reasonJa": "説明文に音楽と写真の撮影用であることが記載されており、サムネイルも都市の風景を描いたものでナイトクラブの空間ではないため。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2027-01-01T02:51:24.920077+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_43a65efc-c5a2-4712-ab24-33287cae1b59",
+    "name": "宵灯町 -Yoiakari-",
+    "author": "W・Bイェーツ",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "Description mentions a snowy winter town with a steam train, shopping street, and Christmas tree",
+        "Tags include japanese, christmas, snow, photo, and retro",
+        "Thumbnail shows a snowy street in a town with lanterns and a Christmas tree",
+        "No mention of nightclub, DJ, rave, or music venue features in metadata"
+      ],
+      "reasonJa": "雪の降る町並みや商店街を散策して楽しむためのワールドであり、ナイトクラブやDJイベントの会場ではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2027-01-01T02:51:26.241508+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
   }
 ]
