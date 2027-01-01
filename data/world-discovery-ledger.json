@@ -806,6 +806,22 @@
     ]
   },
   {
+    "id": "wrld_285b31b7-ff85-4e9c-a101-217e70ebab8d",
+    "name": "今年のツリーはよく燃える – Christmas Tree Bonfire",
+    "authorHint": "",
+    "firstSeenAt": "2027-01-01",
+    "lastSeenAt": "2027-01-01",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260695",
+        "firstSeenAt": "2027-01-01",
+        "lastSeenAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "wrld_28f87118-050c-4d1f-a6b1-74a73f7a6b88",
     "name": "Under Ground",
     "authorHint": "EHAR",
@@ -983,6 +999,22 @@
         "source": "catalog",
         "ref": "data/worlds.json",
         "firstSeenAt": "2026-10-06",
+        "lastSeenAt": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "wrld_31f0f774-b51a-49fb-b237-744e6ac3ea1b",
+    "name": "心象風景 Shinsho Fukei",
+    "authorHint": "",
+    "firstSeenAt": "2027-01-01",
+    "lastSeenAt": "2027-01-01",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260710",
+        "firstSeenAt": "2027-01-01",
         "lastSeenAt": "2027-01-01"
       }
     ]
@@ -2030,6 +2062,22 @@
     ]
   },
   {
+    "id": "wrld_63e9ef12-588e-4695-a61e-d00425c38993",
+    "name": "Fantastic Magic 湖に降るクリスマス",
+    "authorHint": "",
+    "firstSeenAt": "2027-01-01",
+    "lastSeenAt": "2027-01-01",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260864",
+        "firstSeenAt": "2027-01-01",
+        "lastSeenAt": "2027-01-01"
+      }
+    ]
+  },
+  {
     "id": "wrld_654d9708-c6ad-4120-a8cc-52048fea24d7",
     "name": "NOIR X ECLIPSE",
     "authorHint": "Dustyᵀᴹ",
@@ -2128,6 +2176,22 @@
         "ref": "https://sia-vr.com/vrchat-world-231650",
         "firstSeenAt": "2026-11-04",
         "lastSeenAt": "2026-11-26"
+      }
+    ]
+  },
+  {
+    "id": "wrld_6f03b919-5774-4823-b291-c0075138ee97",
+    "name": "Home For Christmas",
+    "authorHint": "",
+    "firstSeenAt": "2027-01-01",
+    "lastSeenAt": "2027-01-01",
+    "status": "pending",
+    "evidence": [
+      {
+        "source": "sia_vr_club",
+        "ref": "https://sia-vr.com/vrchat-world-260725",
+        "firstSeenAt": "2027-01-01",
+        "lastSeenAt": "2027-01-01"
       }
     ]
   },

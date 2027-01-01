@@ -46,5 +46,69 @@
     ],
     "firstDiscoveredAt": "2026-12-31",
     "lastSeenAt": "2026-12-31"
+  },
+  {
+    "id": "wrld_63e9ef12-588e-4695-a61e-d00425c38993",
+    "name": "Fantastic Magic 湖に降るクリスマス",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260864",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2027-01-01",
+    "lastSeenAt": "2027-01-01"
+  },
+  {
+    "id": "wrld_6f03b919-5774-4823-b291-c0075138ee97",
+    "name": "Home For Christmas",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260725",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2027-01-01",
+    "lastSeenAt": "2027-01-01"
+  },
+  {
+    "id": "wrld_285b31b7-ff85-4e9c-a101-217e70ebab8d",
+    "name": "今年のツリーはよく燃える – Christmas Tree Bonfire",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260695",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2027-01-01",
+    "lastSeenAt": "2027-01-01"
+  },
+  {
+    "id": "wrld_31f0f774-b51a-49fb-b237-744e6ac3ea1b",
+    "name": "心象風景 Shinsho Fukei",
+    "authorHint": "",
+    "source": "https://sia-vr.com/vrchat-world-260710",
+    "sourceCategories": [
+      "sia_vr_club"
+    ],
+    "confidenceScore": 72,
+    "confidence": "awaiting-public-metadata",
+    "reasons": [
+      "source:sia-vr-club"
+    ],
+    "firstDiscoveredAt": "2027-01-01",
+    "lastSeenAt": "2027-01-01"
   }
 ]
