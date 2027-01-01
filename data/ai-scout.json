@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T00:27:25+00:00",
+  "updatedAt": "2027-01-01T00:29:35+00:00",
   "methodVersion": "1.0",
   "modelConfigured": true,
   "scope": "Visual impressions from one public thumbnail only; not World craftsmanship",
   "summary": {
-    "totalCandidates": 203,
+    "totalCandidates": 205,
     "assessed": 24,
     "newAssessments": 3,
-    "pending": 176
+    "pending": 178
   },
   "scored": [
     {
@@ -572,12 +572,39 @@
       "url": "worlds/wrld_95883f50-4838-4cea-9e80-3347c5caaf5e.html"
     },
     {
+      "id": "wrld_1910ed89-05b9-44e7-b127-9a69b8b976be",
+      "name": "Neptune Night Club",
+      "author": "Plutto2Times",
+      "sourceType": "catalog",
+      "signals": [
+        "AUDIOLINK",
+        "STAGE"
+      ],
+      "url": "worlds/wrld_1910ed89-05b9-44e7-b127-9a69b8b976be.html"
+    },
+    {
+      "id": "wrld_f24c80bd-4741-449f-9ccb-a3711ee8e38a",
+      "name": "Pristine",
+      "author": "Unknown",
+      "sourceType": "discovery",
+      "signals": [],
+      "url": "https://vrcmap.com/world/wrld_f24c80bd-4741-449f-9ccb-a3711ee8e38a"
+    },
+    {
       "id": "wrld_2a121ee1-85b0-4fcf-b39c-76d24566d467",
       "name": "十二月の灯り – December Glow",
       "author": "Unknown",
       "sourceType": "discovery",
       "signals": [],
       "url": "https://vrcmap.com/world/wrld_2a121ee1-85b0-4fcf-b39c-76d24566d467"
+    },
+    {
+      "id": "wrld_43a65efc-c5a2-4712-ab24-33287cae1b59",
+      "name": "宵灯町 -Yoiakari-",
+      "author": "Unknown",
+      "sourceType": "discovery",
+      "signals": [],
+      "url": "https://vrcmap.com/world/wrld_43a65efc-c5a2-4712-ab24-33287cae1b59"
     },
     {
       "id": "wrld_720dce63-a9a7-4f95-af91-3ab9ad7801a9",
@@ -640,24 +667,24 @@
       "url": "worlds/wrld_99056035-58bd-4ad7-8edd-e90360312490.html"
     },
     {
-      "id": "wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89",
-      "name": "Lights Out Night Club",
-      "author": "Lights Out Host",
+      "id": "wrld_93b579a8-2e50-40a1-96c2-42aadf03d19f",
+      "name": "Decibel Vault VR Event Center",
+      "author": "SoundInVolumes",
       "sourceType": "catalog",
       "signals": [
-        "AUDIOLINK"
+        "STAGE"
       ],
-      "url": "worlds/wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89.html"
+      "url": "worlds/wrld_93b579a8-2e50-40a1-96c2-42aadf03d19f.html"
     },
     {
-      "id": "wrld_53631603-d238-43f5-bb72-c71b63d16c50",
-      "name": "LIQUID ˸ LAB",
-      "author": "Italiandogs",
+      "id": "wrld_b0f29164-495d-443b-869d-afc6bc99e3f2",
+      "name": "Girl's night",
+      "author": "Ame୨୧",
       "sourceType": "catalog",
       "signals": [
         "AUDIOLINK"
       ],
-      "url": "worlds/wrld_53631603-d238-43f5-bb72-c71b63d16c50.html"
+      "url": "worlds/wrld_b0f29164-495d-443b-869d-afc6bc99e3f2.html"
     },
     {
       "id": "wrld_5ba82632-3195-4358-b8f7-e0e63983abb6",
@@ -668,16 +695,6 @@
         "AUDIOLINK"
       ],
       "url": "worlds/wrld_5ba82632-3195-4358-b8f7-e0e63983abb6.html"
-    },
-    {
-      "id": "wrld_7da653ea-7eab-432a-90ba-fa158398d47e",
-      "name": "Midnight Street Club",
-      "author": "nnnnnnなす",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_7da653ea-7eab-432a-90ba-fa158398d47e.html"
     },
     {
       "id": "wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682",
@@ -768,26 +785,6 @@
         "IMMERSIVE"
       ],
       "url": "worlds/wrld_aa51adba-1554-4d53-b9a5-fa1501ed32d2.html"
-    },
-    {
-      "id": "wrld_1c01d4a5-521a-47bd-9172-f36a8c712384",
-      "name": "Udder Rave",
-      "author": "MøøƁerriღ",
-      "sourceType": "catalog",
-      "signals": [
-        "AUDIOLINK"
-      ],
-      "url": "worlds/wrld_1c01d4a5-521a-47bd-9172-f36a8c712384.html"
-    },
-    {
-      "id": "wrld_0508f15f-869b-44d4-b538-1f6615fd5273",
-      "name": "アストロビーチ",
-      "author": "チョス_Thoth",
-      "sourceType": "catalog",
-      "signals": [
-        "STAGE"
-      ],
-      "url": "worlds/wrld_0508f15f-869b-44d4-b538-1f6615fd5273.html"
     }
   ],
   "attempts": {
@@ -872,19 +869,19 @@
       "status": "assessed"
     },
     "wrld_1b80e09e-99f0-4b68-8289-0acd55c48a89": {
-      "checkedAt": "2026-12-31T00:27:25+00:00",
-      "status": "provider-unavailable"
+      "checkedAt": "2027-01-01T00:29:21+00:00",
+      "status": "assessed"
     },
     "wrld_53631603-d238-43f5-bb72-c71b63d16c50": {
-      "checkedAt": "2026-12-24T23:26:53+00:00",
+      "checkedAt": "2027-01-01T00:29:25+00:00",
       "status": "assessed"
     },
     "wrld_5ba82632-3195-4358-b8f7-e0e63983abb6": {
-      "checkedAt": "2026-12-24T23:26:55+00:00",
+      "checkedAt": "2027-01-01T00:29:33+00:00",
       "status": "insufficient-image"
     },
     "wrld_7da653ea-7eab-432a-90ba-fa158398d47e": {
-      "checkedAt": "2026-10-08T23:45:29+00:00",
+      "checkedAt": "2027-01-01T00:29:35+00:00",
       "status": "assessed"
     },
     "wrld_d2ce9adb-944d-43bb-b98d-0d9907be1682": {
