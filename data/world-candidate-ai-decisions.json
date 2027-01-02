@@ -2042,5 +2042,105 @@
     "discoverySources": [
       "sia_vr_club"
     ]
+  },
+  {
+    "id": "wrld_63e9ef12-588e-4695-a61e-d00425c38993",
+    "name": "Fantastic Magic 湖に降るクリスマス",
+    "author": "ぽかりす。",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "Description describes a Christmas-themed show and story world around a lakeside setting",
+        "Thumbnails show a festive Christmas scene rather than a nightclub or DJ venue",
+        "No mention of DJ events, electronic music, or rave spaces in the metadata"
+      ],
+      "reasonJa": "クリスマスをテーマにしたショーや物語を楽しむためのワールドであり、ナイトクラブやDJイベントの会場ではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2027-01-02T01:17:08.314873+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_6f03b919-5774-4823-b291-c0075138ee97",
+    "name": "Home For Christmas",
+    "author": "Lilly the cat",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "Description describes a cozy Scandinavian-inspired cabin for winter",
+        "Tags include christmas, cabin, cozy, aurora, and winter",
+        "Thumbnail shows an interior living room with a Christmas tree"
+      ],
+      "reasonJa": "スカンジナビア風のクリスマス装飾が施された居心地の良いキャビンであり、クラブやレイブスペースではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2027-01-02T01:17:10.010305+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_285b31b7-ff85-4e9c-a101-217e70ebab8d",
+    "name": "今年のツリーはよく燃える - Christmas Tree Bonfire",
+    "author": "まっすたー",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "Description states the world is for gathering around and watching a Christmas tree bonfire.",
+        "The concept is inspired by the Japanese 'otakiage' tradition of burning things with gratitude.",
+        "Tags include christmas, fire, winter, and snow with no mention of music or clubs."
+      ],
+      "reasonJa": "クリスマスツリーの焚き火を囲んで眺めるためのワールドであり、ナイトクラブやDJイベントの会場ではありません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2027-01-02T01:17:13.237032+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
+  },
+  {
+    "id": "wrld_31f0f774-b51a-49fb-b237-744e6ac3ea1b",
+    "name": "心象風景 Shinsho Fukei",
+    "author": "-Yoichi-",
+    "status": "needs_review",
+    "classification": {
+      "verdict": "not_club",
+      "confidence": 1.0,
+      "evidence": [
+        "雪の村やクリスマスツリーをテーマにしたワールドである",
+        "説明文にクラブやDJイベントに関する記述がない",
+        "サムネイル画像はクリスマスの風景と夜空を示している"
+      ],
+      "reasonJa": "このワールドは雪の村やクリスマスツリーをふんだんにテーマにした景観系ワールドであり、クラブやイベント用の設備は確認されません。",
+      "imageConsidered": true
+    },
+    "note": "Gemini verdict or independent evidence insufficient; human review required",
+    "reviewedAt": "2027-01-02T01:17:15.721831+00:00",
+    "policyRevision": "dj-tag-auto-admission-20261105-v1",
+    "source": "auto-discovery",
+    "classifierRevision": "dj-tag-auto-admission-20261105-v1",
+    "discoverySources": [
+      "sia_vr_club"
+    ]
   }
 ]
